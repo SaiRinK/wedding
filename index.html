@@ -1,0 +1,3305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#070e22" />
+  <title>김재윤 ♥ 백지연 결혼합니다</title>
+
+  <!-- 카카오톡·문자 링크 공유 미리보기(OG) 태그 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="김재윤 ♥ 백지연 결혼합니다" />
+  <meta property="og:description" content="2027년 2월 13일 토요일 낮 12:00 · S가든웨딩(에스가든대전)" />
+  <!-- 대표 썸네일 이미지는 호스팅 업로드 후 절대 주소(https://...)로 추가하세요:
+  <meta property="og:image" content="https://YOUR-DOMAIN/cover.jpg" />
+  -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+KR:wght@300;400;500;600&family=Noto+Serif+KR:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-deep: #040814;
+      --bg-night: #0b1634;
+      --bg-indigo: #15244d;
+      --card-bg: rgba(14, 24, 54, 0.72);
+      --card-border: rgba(242, 210, 139, 0.22);
+      --gold-100: #fff4d2;
+      --gold-300: #f2d28b;
+      --gold-500: #d5a74f;
+      --gold-700: #9f7529;
+      --text-main: #f8f4ea;
+      --text-sub: rgba(240, 234, 218, 0.78);
+      --text-muted: rgba(214, 206, 186, 0.58);
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --shadow-gold: 0 10px 40px rgba(4, 8, 22, 0.65), 0 0 28px rgba(242, 210, 139, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+    }
+
+    body {
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      background: radial-gradient(ellipse at 50% 0%, #192b5e 0%, #0b1530 42%, #050a18 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.7;
+    }
+
+    body.envelope-locked {
+      overflow: hidden;
+      height: 100vh;
+      height: 100dvh;
+    }
+
+    /* Background Starfield Canvas */
+    #starCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Soft nebula glow */
+    .nebula-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(60% 45% at 18% 18%, rgba(88, 126, 224, 0.14), transparent 70%),
+        radial-gradient(50% 40% at 84% 28%, rgba(242, 210, 139, 0.08), transparent 72%),
+        radial-gradient(70% 50% at 50% 85%, rgba(72, 102, 198, 0.12), transparent 70%);
+    }
+
+    /* Mobile Invitation Shell */
+    .page-shell {
+      position: relative;
+      z-index: 2;
+      max-width: 480px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background: linear-gradient(180deg, rgba(6, 12, 28, 0.25) 0%, rgba(7, 13, 30, 0.55) 50%, rgba(4, 8, 20, 0.78) 100%);
+      box-shadow: 0 0 80px rgba(0, 0, 0, 0.65);
+      border-left: 1px solid rgba(242, 210, 139, 0.09);
+      border-right: 1px solid rgba(242, 210, 139, 0.09);
+      padding-bottom: 96px;
+    }
+
+    /* Floating Top Bar */
+    .floating-bar {
+      position: fixed;
+      top: max(12px, env(safe-area-inset-top));
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(460px, calc(100% - 24px));
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 60;
+      pointer-events: none;
+    }
+
+    .icon-pill {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 13px;
+      border-radius: 999px;
+      border: 1px solid rgba(242, 210, 139, 0.34);
+      background: rgba(8, 15, 36, 0.68);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--gold-100);
+      font-size: 12px;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.25s ease, border-color 0.25s ease;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .icon-pill:hover, .icon-pill:active {
+      transform: translateY(-1px);
+      background: rgba(20, 34, 72, 0.88);
+      border-color: var(--gold-300);
+    }
+
+    .bgm-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px;
+    }
+    .bgm-bars span {
+      width: 2px;
+      height: 4px;
+      background: var(--gold-300);
+      border-radius: 2px;
+      transition: height 0.2s ease;
+    }
+    .bgm-playing .bgm-bars span:nth-child(1) { animation: barPulse 0.9s infinite ease-in-out; }
+    .bgm-playing .bgm-bars span:nth-child(2) { animation: barPulse 0.7s 0.2s infinite ease-in-out; }
+    .bgm-playing .bgm-bars span:nth-child(3) { animation: barPulse 1.0s 0.1s infinite ease-in-out; }
+    @keyframes barPulse {
+      0%, 100% { height: 4px; }
+      50% { height: 12px; }
+    }
+
+    /* ============================================
+       3D ENVELOPE OPENING OVERLAY
+    ============================================ */
+    #envelopeOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background:
+        radial-gradient(ellipse at 50% 35%, rgba(28, 48, 102, 0.92) 0%, rgba(8, 16, 40, 0.97) 58%, rgba(3, 6, 16, 0.99) 100%);
+      transition: opacity 0.95s ease, visibility 0.95s ease, transform 0.95s ease;
+    }
+
+    #envelopeOverlay.opened-done {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: scale(1.04);
+    }
+
+    .env-caption-top {
+      font-family: 'Cinzel', 'Cormorant Garamond', serif;
+      font-size: 12px;
+      letter-spacing: 0.34em;
+      color: var(--gold-300);
+      opacity: 0.9;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      text-align: center;
+    }
+
+    .env-subtitle {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px;
+      color: var(--text-main);
+      margin-bottom: 34px;
+      letter-spacing: 0.08em;
+      text-align: center;
+      text-shadow: 0 2px 14px rgba(242, 210, 139, 0.25);
+    }
+
+    .envelope-stage {
+      position: relative;
+      width: min(326px, 86vw);
+      height: 222px;
+      perspective: 1200px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .env-shadow {
+      position: absolute;
+      bottom: -24px;
+      left: 10%;
+      width: 80%;
+      height: 26px;
+      background: radial-gradient(ellipse at center, rgba(242, 210, 139, 0.28), transparent 72%);
+      filter: blur(8px);
+      transition: opacity 0.6s ease;
+    }
+
+    .envelope {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.5s ease;
+    }
+
+    .envelope-stage:hover .envelope {
+      transform: translateY(-4px);
+    }
+
+    /* Back panel */
+    .env-back {
+      position: absolute;
+      inset: 0;
+      border-radius: 10px;
+      background: linear-gradient(160deg, #162651 0%, #0d1736 100%);
+      border: 1px solid rgba(242, 210, 139, 0.42);
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.68), inset 0 0 30px rgba(242, 210, 139, 0.08);
+      z-index: 1;
+    }
+
+    /* Inner Letter Parchment */
+    .env-letter {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      top: 16px;
+      bottom: 14px;
+      z-index: 2;
+      border-radius: 8px;
+      background: linear-gradient(180deg, #fffaf0 0%, #f5ebd5 100%);
+      color: #1c2440;
+      padding: 18px 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #d7b670;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.32);
+      transition: transform 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.38s;
+    }
+
+    .env-letter::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(182, 140, 62, 0.38);
+      border-radius: 5px;
+      pointer-events: none;
+    }
+
+    .env-letter-kicker {
+      font-family: 'Cinzel', serif;
+      font-size: 9px;
+      letter-spacing: 0.28em;
+      color: #96722d;
+      margin-bottom: 6px;
+    }
+
+    .env-letter-names {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: #182344;
+      letter-spacing: 0.14em;
+      margin-bottom: 6px;
+    }
+
+    .env-letter-date {
+      font-size: 11px;
+      color: #5b5343;
+      letter-spacing: 0.04em;
+    }
+
+    /* Side & Bottom Flaps */
+    .env-front {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      border-radius: 10px;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .env-front::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #1b2d5f 0%, #101d42 100%);
+      clip-path: polygon(0 0, 52% 53%, 0 100%);
+      border-left: 1px solid rgba(242, 210, 139, 0.35);
+    }
+
+    .env-front::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(225deg, #192a58 0%, #0f1c3f 100%);
+      clip-path: polygon(100% 0, 48% 53%, 100% 100%);
+    }
+
+    .env-bottom-flap {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      border-radius: 10px;
+      background: linear-gradient(0deg, #101d42 0%, #1d3166 100%);
+      clip-path: polygon(0 100%, 50% 48%, 100% 100%);
+      filter: drop-shadow(0 -2px 5px rgba(0, 0, 0, 0.35));
+      pointer-events: none;
+    }
+
+    /* Gold foil rim accent on bottom flap */
+    .env-foil-line {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    /* Top Flap (hinged) */
+    .env-top-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 58%;
+      z-index: 5;
+      transform-origin: top center;
+      transform-style: preserve-3d;
+      transition: transform 0.85s cubic-bezier(0.4, 0, 0.2, 1), z-index 0s linear 0.38s;
+      filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.42));
+    }
+
+    .env-top-flap svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Gold Wax Seal Button */
+    .wax-seal {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      transform: translate(-50%, -50%);
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      z-index: 7;
+      border: none;
+      cursor: pointer;
+      background: radial-gradient(circle at 32% 30%, #fff0bb 0%, #e5bc65 36%, #ba8932 76%, #88601d 100%);
+      box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.55),
+        0 0 0 4px rgba(242, 210, 139, 0.16),
+        0 0 28px rgba(242, 210, 139, 0.45),
+        inset 0 2px 4px rgba(255, 255, 255, 0.7),
+        inset 0 -4px 8px rgba(84, 54, 12, 0.55);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #4a3109;
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      animation: sealPulse 2.4s ease-in-out infinite;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+
+    .wax-seal::after {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border-radius: 50%;
+      border: 1px dashed rgba(94, 62, 14, 0.5);
+    }
+
+    @keyframes sealPulse {
+      0%, 100% {
+        box-shadow:
+          0 8px 24px rgba(0, 0, 0, 0.55),
+          0 0 0 3px rgba(242, 210, 139, 0.18),
+          0 0 24px rgba(242, 210, 139, 0.38),
+          inset 0 2px 4px rgba(255, 255, 255, 0.7),
+          inset 0 -4px 8px rgba(84, 54, 12, 0.55);
+      }
+      50% {
+        box-shadow:
+          0 8px 28px rgba(0, 0, 0, 0.55),
+          0 0 0 8px rgba(242, 210, 139, 0.08),
+          0 0 42px rgba(255, 232, 165, 0.65),
+          inset 0 2px 4px rgba(255, 255, 255, 0.8),
+          inset 0 -4px 8px rgba(84, 54, 12, 0.55);
+      }
+    }
+
+    /* Open state */
+    .envelope-stage.opening .wax-seal {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(1.45);
+      pointer-events: none;
+    }
+    .envelope-stage.opening .env-top-flap {
+      transform: rotateX(178deg);
+      z-index: 1;
+    }
+    .envelope-stage.opening .env-letter {
+      transform: translateY(-108px) scale(1.03);
+      z-index: 6;
+    }
+
+    .env-hint {
+      margin-top: 38px;
+      font-size: 13px;
+      color: var(--gold-100);
+      letter-spacing: 0.06em;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      animation: floatHint 2.6s ease-in-out infinite;
+    }
+
+    @keyframes floatHint {
+      0%, 100% { transform: translateY(0); opacity: 0.78; }
+      50% { transform: translateY(-4px); opacity: 1; }
+    }
+
+    .skip-intro-btn {
+      margin-top: 16px;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 12px;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      cursor: pointer;
+    }
+
+    /* Magic Stardust Burst Arc */
+    .magic-arc-overlay {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(480px, 100vw);
+      height: 360px;
+      pointer-events: none;
+      z-index: 130;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+    .magic-arc-overlay.active {
+      opacity: 1;
+    }
+    .magic-arc-path {
+      stroke-dasharray: 620;
+      stroke-dashoffset: 620;
+    }
+    .magic-arc-overlay.active .magic-arc-path {
+      animation: drawArc 1.4s cubic-bezier(0.25, 0.9, 0.35, 1) forwards;
+    }
+    @keyframes drawArc {
+      to { stroke-dashoffset: 0; }
+    }
+
+    /* ============================================
+       HERO SECTION (Fairytale Castle Night)
+    ============================================ */
+    .hero {
+      position: relative;
+      padding: 86px 24px 48px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero-kicker {
+      font-family: 'Cinzel', serif;
+      font-size: 11px;
+      letter-spacing: 0.32em;
+      color: var(--gold-300);
+      margin-bottom: 18px;
+      opacity: 0.92;
+    }
+
+    .hero-castle-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 390px;
+      margin: 0 auto 22px;
+    }
+
+    .hero-castle-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 12px 32px rgba(4, 9, 24, 0.8));
+    }
+
+    .hero-arc-draw {
+      stroke-dasharray: 560;
+      stroke-dashoffset: 560;
+    }
+    .hero-ready .hero-arc-draw {
+      animation: drawArc 2.4s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+    }
+
+    .hero-star-glow {
+      animation: starTwinkle 2.8s ease-in-out infinite;
+      transform-origin: center;
+    }
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.55; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+
+    .hero-couple-names {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 32px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--gold-100);
+      text-shadow: 0 2px 22px rgba(242, 210, 139, 0.32);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+
+    .hero-heart {
+      font-size: 16px;
+      color: var(--gold-300);
+      animation: starTwinkle 2.2s ease-in-out infinite;
+    }
+
+    .hero-eng-names {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 17px;
+      color: var(--gold-300);
+      opacity: 0.88;
+      letter-spacing: 0.14em;
+      margin-bottom: 24px;
+    }
+
+    .hero-meta-box {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 15px 26px;
+      border-radius: 18px;
+      background: rgba(11, 22, 52, 0.62);
+      border: 1px solid rgba(242, 210, 139, 0.28);
+      backdrop-filter: blur(8px);
+      box-shadow: var(--shadow-gold);
+    }
+
+    .hero-date {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-main);
+      letter-spacing: 0.04em;
+    }
+
+    .hero-venue {
+      font-size: 13.5px;
+      color: var(--gold-300);
+      letter-spacing: 0.02em;
+    }
+
+    .scroll-indicator {
+      margin-top: 34px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-muted);
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      font-family: 'Cinzel', serif;
+      animation: floatHint 2.6s ease-in-out infinite;
+    }
+
+    /* ============================================
+       SECTION BASE & SCROLL REVEAL
+    ============================================ */
+    .section {
+      padding: 48px 22px;
+      position: relative;
+    }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 0 auto 24px;
+      width: 68%;
+      opacity: 0.55;
+    }
+    .section-divider::before,
+    .section-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-300), transparent);
+    }
+
+    .section-kicker {
+      font-family: 'Cinzel', serif;
+      font-size: 11px;
+      letter-spacing: 0.3em;
+      color: var(--gold-300);
+      text-align: center;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 21px;
+      font-weight: 600;
+      text-align: center;
+      color: var(--gold-100);
+      letter-spacing: 0.06em;
+      margin-bottom: 24px;
+    }
+
+    .glass-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: var(--shadow-gold);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.85s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ============================================
+       GREETING & PARENTS
+    ============================================ */
+    .greeting-heading {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 17px;
+      color: var(--gold-300);
+      text-align: center;
+      margin-bottom: 18px;
+      letter-spacing: 0.03em;
+    }
+
+    .greeting-text {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px;
+      line-height: 2.05;
+      color: var(--text-main);
+      text-align: center;
+      white-space: pre-line;
+      font-weight: 300;
+      margin-bottom: 26px;
+    }
+
+    .parents-box {
+      border-top: 1px solid rgba(242, 210, 139, 0.2);
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      text-align: center;
+    }
+
+    .parent-row {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px;
+      color: var(--text-main);
+      letter-spacing: 0.03em;
+    }
+
+    .parent-row .role-label {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 12px;
+      color: var(--gold-300);
+      margin-left: 6px;
+      margin-right: 6px;
+    }
+
+    .parent-row .child-name {
+      font-weight: 600;
+      color: var(--gold-100);
+    }
+
+    .subtle-note {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    /* ============================================
+       COUNTDOWN & CALENDAR
+    ============================================ */
+    .dday-badge {
+      text-align: center;
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px;
+      color: var(--gold-100);
+      margin-bottom: 18px;
+    }
+
+    .dday-badge strong {
+      color: var(--gold-300);
+      font-size: 19px;
+      margin: 0 3px;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .cd-item {
+      background: rgba(6, 12, 30, 0.65);
+      border: 1px solid rgba(242, 210, 139, 0.24);
+      border-radius: 14px;
+      padding: 12px 4px;
+      text-align: center;
+    }
+
+    .cd-num {
+      font-family: 'Cinzel', serif;
+      font-size: 23px;
+      font-weight: 600;
+      color: var(--gold-100);
+      line-height: 1.2;
+    }
+
+    .cd-label {
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: var(--gold-300);
+      opacity: 0.82;
+      margin-top: 4px;
+    }
+
+    .calendar-wrap {
+      border-top: 1px solid rgba(242, 210, 139, 0.2);
+      padding-top: 20px;
+    }
+
+    .cal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 14px;
+      padding: 0 4px;
+    }
+
+    .cal-month-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--gold-100);
+      letter-spacing: 0.08em;
+    }
+
+    .cal-time-pill {
+      font-size: 12px;
+      color: var(--gold-300);
+    }
+
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px 2px;
+      text-align: center;
+    }
+
+    .cal-dow {
+      font-size: 11px;
+      color: var(--text-muted);
+      padding-bottom: 8px;
+      font-weight: 500;
+    }
+    .cal-dow.sun { color: #e89b9b; }
+    .cal-dow.sat { color: #9fc0f7; }
+
+    .cal-day {
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13.5px;
+      color: var(--text-sub);
+      border-radius: 50%;
+      position: relative;
+    }
+    .cal-day.sun { color: #f0b2b2; }
+    .cal-day.sat { color: #b5cef7; }
+    .cal-day.wedding-day {
+      background: linear-gradient(135deg, #ffeab0 0%, #d5a74f 100%);
+      color: #161d34 !important;
+      font-weight: 700;
+      box-shadow: 0 0 18px rgba(242, 210, 139, 0.7), 0 0 0 3px rgba(242, 210, 139, 0.22);
+      animation: starTwinkle 2.8s ease-in-out infinite;
+    }
+
+    /* ============================================
+       GALLERY CAROUSEL & GRID
+    ============================================ */
+    .gallery-slider-wrap {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--card-border);
+      box-shadow: var(--shadow-gold);
+      background: #08122b;
+      margin-bottom: 14px;
+    }
+
+    .gallery-track {
+      display: flex;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      touch-action: pan-y;
+    }
+
+    .gallery-slide {
+      min-width: 100%;
+      aspect-ratio: 4 / 3;
+      position: relative;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .gallery-slide img,
+    .gallery-slide svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-slide-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 26px 16px 12px;
+      background: linear-gradient(180deg, transparent, rgba(4, 8, 22, 0.85));
+      font-family: 'Noto Serif KR', serif;
+      font-size: 13px;
+      color: var(--gold-100);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .gallery-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(242, 210, 139, 0.45);
+      background: rgba(6, 12, 30, 0.62);
+      color: var(--gold-100);
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 3;
+    }
+    .gallery-nav-btn.prev { left: 10px; }
+    .gallery-nav-btn.next { right: 10px; }
+
+    .gallery-thumbs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .gallery-thumb {
+      aspect-ratio: 4 / 3;
+      border-radius: 11px;
+      overflow: hidden;
+      border: 1.5px solid rgba(242, 210, 139, 0.16);
+      opacity: 0.72;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      background: #08122b;
+    }
+    .gallery-thumb.active {
+      border-color: var(--gold-300);
+      opacity: 1;
+      transform: scale(1.02);
+      box-shadow: 0 0 12px rgba(242, 210, 139, 0.3);
+    }
+    .gallery-thumb img,
+    .gallery-thumb svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* ============================================
+       VENUE & MAP
+    ============================================ */
+    .venue-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--gold-100);
+      text-align: center;
+      margin-bottom: 4px;
+    }
+    .venue-hall {
+      font-size: 13.5px;
+      color: var(--gold-300);
+      text-align: center;
+      margin-bottom: 8px;
+    }
+    .venue-addr {
+      font-size: 13.5px;
+      color: var(--text-sub);
+      text-align: center;
+      margin-bottom: 14px;
+      word-break: keep-all;
+    }
+
+    .venue-map-card {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(242, 210, 139, 0.26);
+      background: linear-gradient(160deg, #0b1838 0%, #10204b 100%);
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .map-grid-svg {
+      width: 100%;
+      height: 170px;
+      display: block;
+      border-radius: 10px;
+      background: #08122b;
+    }
+
+    .addr-actions {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .btn-gold {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, #f4d892 0%, #cca047 100%);
+      color: #161d34;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    .btn-gold:hover, .btn-gold:active {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+
+    .btn-outline {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(242, 210, 139, 0.36);
+      background: rgba(12, 22, 50, 0.72);
+      color: var(--gold-100);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-outline:hover {
+      background: rgba(24, 38, 82, 0.9);
+      border-color: var(--gold-300);
+    }
+
+    .nav-apps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .nav-app-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      padding: 10px 6px;
+      border-radius: 12px;
+      border: 1px solid rgba(242, 210, 139, 0.22);
+      background: rgba(7, 13, 30, 0.65);
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 12px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    .nav-app-btn:hover {
+      border-color: var(--gold-300);
+      background: rgba(20, 32, 68, 0.85);
+    }
+
+    .amenity-list {
+      border-top: 1px solid rgba(242, 210, 139, 0.16);
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+
+    .amenity-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      line-height: 1.55;
+    }
+
+    .amenity-tag {
+      flex-shrink: 0;
+      font-size: 11px;
+      color: var(--gold-300);
+      border: 1px solid rgba(242, 210, 139, 0.3);
+      border-radius: 6px;
+      padding: 1px 7px;
+      margin-top: 2px;
+    }
+
+    /* ============================================
+       ACCOUNT ACCORDION
+    ============================================ */
+    .accordion-item {
+      border: 1px solid rgba(242, 210, 139, 0.24);
+      border-radius: 15px;
+      background: rgba(8, 15, 36, 0.65);
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      padding: 15px 18px;
+      background: transparent;
+      border: none;
+      color: var(--gold-100);
+      font-family: 'Noto Serif KR', serif;
+      font-size: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .accordion-chevron {
+      transition: transform 0.3s ease;
+      color: var(--gold-300);
+      font-size: 12px;
+    }
+    .accordion-item.open .accordion-chevron {
+      transform: rotate(180deg);
+    }
+
+    .accordion-panel {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+    .accordion-item.open .accordion-panel {
+      max-height: 520px;
+    }
+
+    .account-rows {
+      padding: 0 16px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .account-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(18, 30, 66, 0.65);
+      border: 1px solid rgba(242, 210, 139, 0.16);
+    }
+
+    .account-info {
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .account-info .acc-owner {
+      color: var(--gold-100);
+      font-weight: 500;
+    }
+    .account-info .acc-num {
+      color: var(--text-sub);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+    }
+
+    .copy-mini-btn {
+      flex-shrink: 0;
+      padding: 7px 12px;
+      border-radius: 9px;
+      border: 1px solid rgba(242, 210, 139, 0.4);
+      background: rgba(242, 210, 139, 0.12);
+      color: var(--gold-100);
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    /* ============================================
+       RSVP & GUESTBOOK
+    ============================================ */
+    .form-group {
+      margin-bottom: 14px;
+    }
+    .form-label {
+      display: block;
+      font-size: 12.5px;
+      color: var(--gold-300);
+      margin-bottom: 6px;
+    }
+    .form-input, .form-textarea, .form-select {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 11px;
+      border: 1px solid rgba(242, 210, 139, 0.28);
+      background: rgba(6, 12, 30, 0.72);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+    .form-input:focus, .form-textarea:focus, .form-select:focus {
+      border-color: var(--gold-300);
+    }
+    .form-textarea {
+      min-height: 76px;
+      resize: vertical;
+    }
+
+    .radio-chips {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .radio-chips.cols-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .chip-btn {
+      padding: 10px 8px;
+      border-radius: 10px;
+      border: 1px solid rgba(242, 210, 139, 0.24);
+      background: rgba(6, 12, 30, 0.6);
+      color: var(--text-sub);
+      font-size: 13px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+    .chip-btn.selected {
+      border-color: var(--gold-300);
+      background: rgba(242, 210, 139, 0.18);
+      color: var(--gold-100);
+      font-weight: 500;
+    }
+
+    .rsvp-summary-bar {
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(242, 210, 139, 0.08);
+      border: 1px dashed rgba(242, 210, 139, 0.24);
+      font-size: 12px;
+      color: var(--text-sub);
+      text-align: center;
+    }
+
+    /* Guestbook list */
+    .guestbook-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .gb-card {
+      padding: 13px 15px;
+      border-radius: 14px;
+      background: rgba(8, 15, 36, 0.65);
+      border: 1px solid rgba(242, 210, 139, 0.18);
+      position: relative;
+    }
+    .gb-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+    .gb-author {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold-100);
+    }
+    .gb-date {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .gb-msg {
+      font-size: 13.5px;
+      color: var(--text-sub);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .gb-del {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 11px;
+      margin-left: 8px;
+      cursor: pointer;
+    }
+
+    /* ============================================
+       SHARE & FOOTER
+    ============================================ */
+    .share-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 36px 22px 24px;
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+    .footer-names {
+      font-family: 'Cinzel', serif;
+      font-size: 13px;
+      letter-spacing: 0.24em;
+      color: var(--gold-300);
+      margin-bottom: 6px;
+    }
+
+    .host-trigger-wrap {
+      margin-top: 18px;
+    }
+
+    /* Bottom Toast */
+    #toast {
+      position: fixed;
+      bottom: max(24px, env(safe-area-inset-bottom));
+      left: 50%;
+      transform: translate(-50%, 16px);
+      background: rgba(12, 22, 52, 0.96);
+      border: 1px solid var(--gold-300);
+      color: var(--gold-100);
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 13px;
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.55);
+      z-index: 250;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      max-width: 90vw;
+      text-align: center;
+    }
+    #toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* ============================================
+       MODALS (Lightbox, Share Guide, Host Editor)
+    ============================================ */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(3, 6, 18, 0.84);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-sheet {
+      width: min(460px, 100%);
+      max-height: 88vh;
+      overflow-y: auto;
+      background: linear-gradient(180deg, #101c42 0%, #09112b 100%);
+      border: 1px solid rgba(242, 210, 139, 0.35);
+      border-radius: 20px;
+      padding: 22px 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72);
+      color: var(--text-main);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(242, 210, 139, 0.2);
+    }
+    .modal-title {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 17px;
+      color: var(--gold-100);
+    }
+    .modal-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid rgba(242, 210, 139, 0.3);
+      background: transparent;
+      color: var(--gold-100);
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .guide-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 14px 0 18px;
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+    .guide-steps li {
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(6, 12, 30, 0.6);
+      border: 1px solid rgba(242, 210, 139, 0.16);
+      line-height: 1.55;
+    }
+    .guide-steps strong {
+      color: var(--gold-300);
+    }
+
+    .lightbox-content {
+      position: relative;
+      width: min(460px, 100%);
+      text-align: center;
+    }
+    .lightbox-frame {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(242, 210, 139, 0.35);
+      background: #060c1f;
+      margin-bottom: 12px;
+    }
+    .lightbox-frame img,
+    .lightbox-frame svg {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Host Editor Account Dynamic Rows */
+    .editor-section-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--gold-300);
+      margin: 18px 0 10px;
+      padding-top: 12px;
+      border-top: 1px dashed rgba(242, 210, 139, 0.2);
+    }
+    .editor-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .editor-acc-item {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr 1fr auto;
+      gap: 6px;
+      margin-bottom: 8px;
+      align-items: center;
+    }
+    .editor-acc-item input {
+      padding: 8px 9px;
+      font-size: 12px;
+    }
+
+    /* Sparkle Particle on Tap */
+    .tap-sparkle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 150;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fff8d6 0%, #f2d28b 50%, transparent 72%);
+      animation: sparklePop 0.7s ease-out forwards;
+    }
+    @keyframes sparklePop {
+      0% { transform: translate(-50%, -50%) scale(0.4); opacity: 1; }
+      100% { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1.3); opacity: 0; }
+    }
+
+    .hidden { display: none !important; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body class="envelope-locked">
+  <!-- Background Canvas Stars -->
+  <canvas id="starCanvas" aria-hidden="true"></canvas>
+  <div class="nebula-layer" aria-hidden="true"></div>
+
+  <!-- Golden Magic Arc Burst Overlay -->
+  <svg class="magic-arc-overlay" id="magicArcOverlay" viewBox="0 0 480 340" aria-hidden="true">
+    <defs>
+      <linearGradient id="burstGold" x1="0%" y1="100%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f2d28b" stop-opacity="0" />
+        <stop offset="40%" stop-color="#fff4cc" stop-opacity="1" />
+        <stop offset="75%" stop-color="#f2d28b" stop-opacity="0.95" />
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      </linearGradient>
+      <filter id="glowBurst">
+        <feGaussianBlur stdDeviation="3.5" result="blur" />
+        <feMerge>
+          <feMergeNode in="blur" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+    </defs>
+    <path class="magic-arc-path" d="M 35 280 C 120 35, 360 35, 445 250" fill="none" stroke="url(#burstGold)" stroke-width="3.5" stroke-linecap="round" filter="url(#glowBurst)" />
+  </svg>
+
+  <!-- Floating Controls -->
+  <div class="floating-bar">
+    <button type="button" class="icon-pill" id="replayBtn" title="오프닝 다시 보기">
+      <span>✦</span>
+      <span>오프닝</span>
+    </button>
+    <button type="button" class="icon-pill" id="bgmBtn" aria-label="배경음악 재생 또는 정지">
+      <span class="bgm-bars"><span></span><span></span><span></span></span>
+      <span id="bgmLabel">BGM OFF</span>
+    </button>
+  </div>
+
+  <!-- ============================================
+       3D ENVELOPE OPENING CURTAIN
+  ============================================ -->
+  <div id="envelopeOverlay" role="dialog" aria-label="청첩장 봉투 오프닝">
+    <p class="env-caption-top">Once Upon a Starlight</p>
+    <p class="env-subtitle" id="envSubtitle">김재윤 ♥ 백지연의 초대장</p>
+
+    <div class="envelope-stage" id="envelopeStage">
+      <div class="env-shadow"></div>
+      <div class="envelope">
+        <div class="env-back"></div>
+
+        <!-- Rising Letter -->
+        <div class="env-letter">
+          <p class="env-letter-kicker">WEDDING INVITATION</p>
+          <p class="env-letter-names" id="envLetterNames">김재윤 · 백지연</p>
+          <p class="env-letter-date" id="envLetterDate">2027. 02. 13. 토 낮 12:00</p>
+        </div>
+
+        <!-- Front pocket -->
+        <div class="env-front"></div>
+        <div class="env-bottom-flap"></div>
+        <svg class="env-foil-line" viewBox="0 0 326 222" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 222 L163 106 L326 222" fill="none" stroke="rgba(242,210,139,0.38)" stroke-width="1.2" />
+        </svg>
+
+        <!-- Hinged Top Flap -->
+        <div class="env-top-flap">
+          <svg viewBox="0 0 326 128" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="flapGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#223873" />
+                <stop offset="100%" stop-color="#111e44" />
+              </linearGradient>
+            </defs>
+            <path d="M0 0 H326 L163 122 Z" fill="url(#flapGrad)" stroke="rgba(242,210,139,0.48)" stroke-width="1.5" />
+          </svg>
+        </div>
+
+        <!-- Gold Wax Seal Button -->
+        <button type="button" class="wax-seal" id="waxSealBtn" aria-label="황금 실링을 눌러 봉투 열기">
+          <span id="waxMonogram">J&amp;J</span>
+        </button>
+      </div>
+    </div>
+
+    <p class="env-hint">✦ 황금 실링을 터치하여 봉투를 열어주세요</p>
+    <button type="button" class="skip-intro-btn" id="skipIntroBtn">바로 본문 보기</button>
+  </div>
+
+  <!-- ============================================
+       MAIN MOBILE INVITATION SHELL
+  ============================================ -->
+  <main class="page-shell">
+    <!-- 1. HERO -->
+    <section class="hero" id="heroSection">
+      <p class="hero-kicker">OUR FAIRYTALE BEGINS</p>
+
+      <div class="hero-castle-wrap">
+        <svg class="hero-castle-svg" viewBox="0 0 400 245" role="img" aria-label="별빛 아래 동화풍 성 일러스트">
+          <defs>
+            <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fff6d6" stop-opacity="0.95" />
+              <stop offset="35%" stop-color="#f2d28b" stop-opacity="0.32" />
+              <stop offset="100%" stop-color="#f2d28b" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="castleGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1f346c" />
+              <stop offset="55%" stop-color="#101d42" />
+              <stop offset="100%" stop-color="#070e23" />
+            </linearGradient>
+            <linearGradient id="arcGradHero" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#f2d28b" stop-opacity="0.1" />
+              <stop offset="35%" stop-color="#fff2c4" stop-opacity="0.95" />
+              <stop offset="70%" stop-color="#e7be6a" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05" />
+            </linearGradient>
+            <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#132654" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="#060c1d" stop-opacity="0.1" />
+            </linearGradient>
+            <filter id="softGoldGlow">
+              <feGaussianBlur stdDeviation="2.4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+
+          <!-- Crescent Moon & Glow -->
+          <circle cx="292" cy="68" r="56" fill="url(#moonGlow)" />
+          <path d="M294 40 A28 28 0 1 0 318 82 A23 23 0 1 1 294 40 Z" fill="#fff2c6" opacity="0.95" />
+
+          <!-- Starlight Sweeping Arc (Disney Opening homage, original path) -->
+          <path class="hero-arc-draw" d="M 28 182 C 95 22, 298 16, 376 168" fill="none" stroke="url(#arcGradHero)" stroke-width="2.4" stroke-linecap="round" filter="url(#softGoldGlow)" />
+
+          <!-- Twinkling Stars along arc -->
+          <g class="hero-star-glow" fill="#fff5cc">
+            <path d="M126 66 L128.5 72 L134.5 74.5 L128.5 77 L126 83 L123.5 77 L117.5 74.5 L123.5 72 Z" />
+          </g>
+          <g class="hero-star-glow" style="animation-delay:0.8s" fill="#f2d28b">
+            <path d="M200 32 L202 37 L207 39 L202 41 L200 46 L198 41 L193 39 L198 37 Z" />
+          </g>
+          <g class="hero-star-glow" style="animation-delay:1.5s" fill="#fff5cc">
+            <circle cx="72" cy="112" r="2.2" />
+            <circle cx="348" cy="122" r="2" />
+            <circle cx="256" cy="52" r="1.8" />
+          </g>
+
+          <!-- Original Fairytale Castle Silhouette -->
+          <g fill="url(#castleGrad)" stroke="rgba(242,210,139,0.28)" stroke-width="0.9">
+            <!-- Distant hills -->
+            <path d="M12 204 Q100 176 200 184 Q300 172 388 204 Z" opacity="0.65" />
+            <!-- Left outer turret -->
+            <rect x="114" y="136" width="22" height="68" />
+            <polygon points="109,136 125,94 141,136" />
+            <!-- Left inner spire -->
+            <rect x="148" y="114" width="26" height="90" />
+            <polygon points="143,114 161,72 179,114" />
+            <!-- Central grand keep -->
+            <rect x="176" y="122" width="48" height="82" />
+            <rect x="187" y="92" width="26" height="32" />
+            <polygon points="181,92 200,44 219,92" />
+            <!-- Right inner spire -->
+            <rect x="226" y="118" width="26" height="86" />
+            <polygon points="221,118 239,76 257,118" />
+            <!-- Right outer turret -->
+            <rect x="264" y="140" width="22" height="64" />
+            <polygon points="259,140 275,98 291,140" />
+            <!-- Base wall & arch gate -->
+            <path d="M98 204 V178 H116 V164 H284 V178 H302 V204 Z" />
+          </g>
+
+          <!-- Warm glowing windows -->
+          <g fill="#ffe296" opacity="0.92">
+            <rect x="122" y="148" width="6" height="10" rx="3" />
+            <rect x="158" y="126" width="6" height="11" rx="3" />
+            <rect x="196" y="103" width="8" height="12" rx="4" />
+            <rect x="188" y="136" width="7" height="12" rx="3.5" />
+            <rect x="205" y="136" width="7" height="12" rx="3.5" />
+            <rect x="236" y="129" width="6" height="11" rx="3" />
+            <rect x="272" y="151" width="6" height="10" rx="3" />
+            <!-- Central arched doorway -->
+            <path d="M190 204 V186 A10 10 0 0 1 210 186 V204 Z" fill="#f7cf73" opacity="0.88" />
+          </g>
+
+          <!-- Spire Tip Star -->
+          <circle cx="200" cy="43" r="3.4" fill="#fff5cf" filter="url(#softGoldGlow)" />
+          <line x1="125" y1="94" x2="125" y2="85" stroke="#f2d28b" stroke-width="1" />
+          <line x1="161" y1="72" x2="161" y2="62" stroke="#f2d28b" stroke-width="1" />
+          <line x1="239" y1="76" x2="239" y2="66" stroke="#f2d28b" stroke-width="1" />
+          <line x1="275" y1="98" x2="275" y2="89" stroke="#f2d28b" stroke-width="1" />
+
+          <!-- Reflection Lake -->
+          <rect x="0" y="204" width="400" height="41" fill="url(#waterGrad)" />
+          <g fill="#f2d28b" opacity="0.32">
+            <rect x="176" y="211" width="48" height="2" rx="1" />
+            <rect x="186" y="219" width="28" height="1.5" rx="1" />
+            <rect x="278" y="214" width="32" height="1.5" rx="1" />
+            <rect x="192" y="227" width="16" height="1.2" rx="1" />
+          </g>
+        </svg>
+      </div>
+
+      <h1 class="hero-couple-names">
+        <span id="heroGroomName">김재윤</span>
+        <span class="hero-heart" aria-hidden="true">✦</span>
+        <span id="heroBrideName">백지연</span>
+      </h1>
+      <p class="hero-eng-names" id="heroEngNames">Jaeyoon &amp; Jiyeon</p>
+
+      <div class="hero-meta-box">
+        <p class="hero-date" id="heroDateDisplay">2027년 2월 13일 토요일 낮 12:00</p>
+        <p class="hero-venue" id="heroVenueDisplay">S가든웨딩 (에스가든대전)</p>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>SCROLL</span>
+        <span>↓</span>
+      </div>
+    </section>
+
+    <!-- 2. GREETING & PARENTS -->
+    <section class="section reveal" id="greetingSection">
+      <div class="section-divider"><span>✦</span></div>
+      <p class="section-kicker">Invitation</p>
+      <h2 class="section-title">소중한 분들을 초대합니다</h2>
+
+      <div class="glass-card">
+        <p class="greeting-heading" id="greetingTitle">어느 별빛 아래, 두 사람의 이야기</p>
+        <p class="greeting-text" id="greetingBody"></p>
+
+        <div class="parents-box" id="parentsBox"></div>
+      </div>
+    </section>
+
+    <!-- 3. D-DAY COUNTDOWN & CALENDAR -->
+    <section class="section reveal" id="calendarSection">
+      <div class="section-divider"><span>✦</span></div>
+      <p class="section-kicker">Save the Date</p>
+      <h2 class="section-title">우리의 빛나는 날</h2>
+
+      <div class="glass-card">
+        <p class="dday-badge" id="ddayBadge">예식일까지 계산 중...</p>
+
+        <div class="countdown-grid" aria-label="실시간 D-day 카운트다운">
+          <div class="cd-item">
+            <div class="cd-num" id="cdDays">--</div>
+            <div class="cd-label">DAYS</div>
+          </div>
+          <div class="cd-item">
+            <div class="cd-num" id="cdHours">--</div>
+            <div class="cd-label">HOURS</div>
+          </div>
+          <div class="cd-item">
+            <div class="cd-num" id="cdMins">--</div>
+            <div class="cd-label">MIN</div>
+          </div>
+          <div class="cd-item">
+            <div class="cd-num" id="cdSecs">--</div>
+            <div class="cd-label">SEC</div>
+          </div>
+        </div>
+
+        <div class="calendar-wrap">
+          <div class="cal-header">
+            <span class="cal-month-title" id="calMonthTitle">2027년 2월</span>
+            <span class="cal-time-pill" id="calTimePill">토요일 낮 12:00</span>
+          </div>
+          <div class="cal-grid" id="calendarGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. GALLERY -->
+    <section class="section reveal" id="gallerySection">
+      <div class="section-divider"><span>✦</span></div>
+      <p class="section-kicker">Gallery</p>
+      <h2 class="section-title">우리의 밤하늘 앨범</h2>
+
+      <div class="gallery-slider-wrap">
+        <div class="gallery-track" id="galleryTrack"></div>
+        <button type="button" class="gallery-nav-btn prev" id="galleryPrev" aria-label="이전 사진">‹</button>
+        <button type="button" class="gallery-nav-btn next" id="galleryNext" aria-label="다음 사진">›</button>
+      </div>
+
+      <div class="gallery-thumbs" id="galleryThumbs"></div>
+      <p class="subtle-note" id="galleryHintNote" style="margin-top:12px;">
+        사진을 누르면 크게 볼 수 있으며, 호스트 설정에서 실제 웨딩 사진으로 바꿀 수 있습니다.
+      </p>
+    </section>
+
+    <!-- 5. LOCATION & DIRECTIONS -->
+    <section class="section reveal" id="locationSection">
+      <div class="section-divider"><span>✦</span></div>
+      <p class="section-kicker">Location</p>
+      <h2 class="section-title">오시는 길</h2>
+
+      <div class="glass-card">
+        <h3 class="venue-name" id="venueName">S가든웨딩 (에스가든대전)</h3>
+        <p class="venue-hall hidden" id="venueHall"></p>
+        <p class="venue-addr" id="venueAddress">대전광역시 서구 월드컵대로484번안길 10</p>
+
+        <div class="venue-map-card">
+          <svg class="map-grid-svg" viewBox="0 0 360 170" role="img" aria-label="예식장 위치 카드">
+            <defs>
+              <radialGradient id="pinHalo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f2d28b" stop-opacity="0.65" />
+                <stop offset="100%" stop-color="#f2d28b" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <!-- Subtle dark blueprint roads -->
+            <g stroke="rgba(162, 188, 240, 0.16)" stroke-width="1" fill="none">
+              <path d="M0 40 H360" />
+              <path d="M0 95 H360" />
+              <path d="M0 140 H360" />
+              <path d="M70 0 V170" />
+              <path d="M180 0 V170" />
+              <path d="M290 0 V170" />
+            </g>
+            <path d="M0 120 Q90 92 180 86 T360 54" fill="none" stroke="rgba(242, 210, 139, 0.34)" stroke-width="3" />
+            <path d="M126 0 Q158 76 218 170" fill="none" stroke="rgba(162, 188, 240, 0.25)" stroke-width="2.2" />
+            <!-- Pin -->
+            <circle cx="180" cy="84" r="34" fill="url(#pinHalo)" class="hero-star-glow" />
+            <path d="M180 54 C169 54 161 62 161 72 C161 86 180 104 180 104 C180 104 199 86 199 72 C199 62 191 54 180 54 Z" fill="#f2d28b" />
+            <circle cx="180" cy="72" r="6.5" fill="#101d42" />
+            <!-- Venue label -->
+            <rect x="95" y="114" width="170" height="32" rx="16" fill="rgba(7,14,34,0.88)" stroke="rgba(242,210,139,0.5)" stroke-width="1" />
+            <text x="180" y="135" text-anchor="middle" fill="#fff4d2" font-size="12" font-family="Noto Sans KR, sans-serif">S가든웨딩 · 에스가든대전</text>
+          </svg>
+        </div>
+
+        <div class="addr-actions">
+          <button type="button" class="btn-gold" id="copyAddressBtn">주소 복사하기</button>
+          <a class="btn-outline" id="callVenueBtn" href="tel:042-538-9946">전화 연결</a>
+        </div>
+
+        <div class="nav-apps-grid">
+          <a class="nav-app-btn" id="naverMapLink" target="_blank" rel="noopener noreferrer">
+            <span style="color:#4ADE80;font-weight:700;">N</span>
+            <span>네이버지도</span>
+          </a>
+          <a class="nav-app-btn" id="kakaoMapLink" target="_blank" rel="noopener noreferrer">
+            <span style="color:#FDE047;font-weight:700;">K</span>
+            <span>카카오맵</span>
+          </a>
+          <a class="nav-app-btn" id="googleMapLink" target="_blank" rel="noopener noreferrer">
+            <span style="color:#93C5FD;font-weight:700;">G</span>
+            <span>구글지도</span>
+          </a>
+        </div>
+
+        <div class="amenity-list" id="amenityList"></div>
+      </div>
+    </section>
+
+    <!-- 6. ACCOUNTS -->
+    <section class="section reveal" id="accountSection">
+      <div class="section-divider"><span>✦</span></div>
+      <p class="section-kicker">Heart</p>
+      <h2 class="section-title">마음 전하실 곳</h2>
+
+      <div class="glass-card">
+        <p class="subtle-note" style="margin-bottom:18px;">
+          참석이 어려우신 분들을 위해<br />축의금 계좌 안내 공간을 마련해 두었습니다.
+        </p>
+
+        <div class="accordion-item" id="accGroomItem">
+          <button type="button" class="accordion-trigger" data-acc="accGroomItem">
+            <span>신랑 측 계좌번호</span>
+            <span class="accordion-chevron">▼</span>
+          </button>
+          <div class="accordion-panel">
+            <div class="account-rows" id="groomAccountsBox"></div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="accBrideItem">
+          <button type="button" class="accordion-trigger" data-acc="accBrideItem">
+            <span>신부 측 계좌번호</span>
+            <span class="accordion-chevron">▼</span>
+          </button>
+          <div class="accordion-panel">
+            <div class="account-rows" id="brideAccountsBox"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RSVP -->
+    <section class="section reveal" id="rsvpSection">
+      <div class="section-divider"><span>✦</span></div>
+      <p class="section-kicker">R.S.V.P.</p>
+      <h2 class="section-title">참석 의사 전달</h2>
+
+      <div class="glass-card">
+        <div id="externalRsvpBox" class="hidden" style="margin-bottom:18px;">
+          <a class="btn-gold" id="externalRsvpBtn" target="_blank" rel="noopener noreferrer" style="width:100%;">공식 참석 여부 폼 작성하기</a>
+          <p class="subtle-note" style="margin-top:8px;">실제 참석 인원은 위 폼으로 집계됩니다.</p>
+        </div>
+
+        <form id="rsvpForm">
+          <div class="form-group">
+            <label class="form-label" for="rsvpName">성함</label>
+            <input class="form-input" id="rsvpName" type="text" placeholder="예: 홍길동" required maxlength="24" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">구분</label>
+            <div class="radio-chips" id="sideChips">
+              <button type="button" class="chip-btn selected" data-value="신랑 측">신랑 측</button>
+              <button type="button" class="chip-btn" data-value="신부 측">신부 측</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">참석 여부</label>
+            <div class="radio-chips cols-3" id="attendChips">
+              <button type="button" class="chip-btn selected" data-value="참석">참석</button>
+              <button type="button" class="chip-btn" data-value="불참">불참</button>
+              <button type="button" class="chip-btn" data-value="미정">미정</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="rsvpCount">동행 인원 (본인 포함) / 식사 여부</label>
+            <div class="editor-row-2">
+              <select class="form-select" id="rsvpCount">
+                <option value="1명">1명</option>
+                <option value="2명">2명</option>
+                <option value="3명">3명</option>
+                <option value="4명 이상">4명 이상</option>
+              </select>
+              <select class="form-select" id="rsvpMeal">
+                <option value="식사 예정">식사 예정</option>
+                <option value="식사 안 함">식사 안 함</option>
+                <option value="미정">미정</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="rsvpNote">전달할 말씀 (선택)</label>
+            <textarea class="form-textarea" id="rsvpNote" placeholder="축하의 말이나 전달 사항을 적어주세요." maxlength="200"></textarea>
+          </div>
+
+          <button type="submit" class="btn-gold" style="width:100%;">참석 의사 저장하기</button>
+        </form>
+
+        <div class="rsvp-summary-bar" id="rsvpSummaryBar">
+          이 기기에 저장된 RSVP: 아직 없음
+        </div>
+        <p class="subtle-note" style="margin-top:10px;">
+          ※ 단일 HTML 파일의 입력창은 현재 기기 브라우저에만 임시 저장됩니다. 모든 하객의 응답을 취합하려면 호스트 설정에서 구글 폼 링크를 연결해 주세요.
+        </p>
+      </div>
+    </section>
+
+    <!-- 8. GUESTBOOK -->
+    <section class="section reveal" id="guestbookSection">
+      <div class="section-divider"><span>✦</span></div>
+      <p class="section-kicker">Guestbook</p>
+      <h2 class="section-title">별빛 방명록</h2>
+
+      <div class="glass-card">
+        <form id="guestbookForm">
+          <div class="form-group">
+            <label class="form-label" for="gbAuthor">작성자</label>
+            <input class="form-input" id="gbAuthor" type="text" placeholder="이름 또는 별명" required maxlength="20" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="gbMessage">축하 메시지</label>
+            <textarea class="form-textarea" id="gbMessage" placeholder="두 사람의 새로운 출발에 따뜻한 별빛을 남겨주세요." required maxlength="240"></textarea>
+          </div>
+          <button type="submit" class="btn-outline" style="width:100%;">별빛 메시지 남기기</button>
+        </form>
+
+        <div class="guestbook-list" id="guestbookList"></div>
+      </div>
+    </section>
+
+    <!-- 9. SHARE -->
+    <section class="section reveal" id="shareSection">
+      <div class="section-divider"><span>✦</span></div>
+      <p class="section-kicker">Share</p>
+      <h2 class="section-title">청첩장 공유하기</h2>
+
+      <div class="glass-card">
+        <div class="share-grid">
+          <button type="button" class="btn-gold" id="shareBtn">청첩장 공유하기</button>
+          <button type="button" class="btn-outline" id="copyLinkBtn">청첩장 링크 복사하기</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="footer-names" id="footerNames">JAEYOON &amp; JIYEON</p>
+      <p id="footerDateVenue">2027. 02. 13 · S가든웨딩 (에스가든대전)</p>
+      <div class="host-trigger-wrap" id="hostTriggerWrap">
+        <button type="button" class="icon-pill" id="openHostEditorBtn" style="margin:0 auto;">
+          <span>⚙</span>
+          <span>호스트 설정 · 정보 추가/수정</span>
+        </button>
+        <p class="subtle-note" style="margin-top:8px;">배포된 페이지에서는 자동 숨김 처리됩니다 (?edit=1로 재열기)</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal">
+    <div class="lightbox-content">
+      <div class="lightbox-frame" id="lightboxFrame"></div>
+      <p id="lightboxCaption" style="font-family:'Noto Serif KR',serif;font-size:14px;color:var(--gold-100);margin-bottom:14px;"></p>
+      <div style="display:flex;gap:10px;justify-content:center;">
+        <button type="button" class="btn-outline" id="lbPrevBtn" style="max-width:96px;">‹ 이전</button>
+        <button type="button" class="btn-gold" id="lbCloseBtn" style="max-width:110px;">닫기</button>
+        <button type="button" class="btn-outline" id="lbNextBtn" style="max-width:96px;">다음 ›</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Share / Deploy Guide Modal -->
+  <div class="modal-backdrop" id="shareGuideModal">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h3 class="modal-title">공유 가능한 링크 만들기</h3>
+        <button type="button" class="modal-close" data-close="shareGuideModal">×</button>
+      </div>
+      <p style="font-size:13.5px;color:var(--text-sub);line-height:1.6;">
+        현재는 기기 안의 파일(로컬)이나 미리보기 화면이라 다른 사람에게 보내면 열리지 않아요. 아래 순서로 올리면 카카오톡·문자로 바로 공유할 수 있는 <strong style="color:var(--gold-100);">https://</strong> 링크가 발급됩니다.
+      </p>
+      <ul class="guide-steps">
+        <li><strong>1단계.</strong> 아래 버튼으로 <code style="color:var(--gold-100);">index.html</code> 파일을 저장합니다. (모든 글자는 소문자)</li>
+        <li><strong>2단계.</strong> PC나 모바일 브라우저에서 <strong>Netlify Drop</strong>, <strong>GitHub Pages</strong>, <strong>Cloudflare Pages</strong> 같은 무료 정적 호스팅에 <code style="color:var(--gold-100);">index.html</code>이 담긴 폴더를 업로드합니다.</li>
+        <li><strong>3단계.</strong> 발급된 <strong>https://</strong> 링크를 카카오톡으로 나에게 먼저 보내 봉투 오프닝·달력·지도 버튼이 잘 열리는지 확인해 주세요.</li>
+      </ul>
+      <div style="display:flex;flex-direction:column;gap:9px;">
+        <button type="button" class="btn-gold" id="modalDownloadHtmlBtn">배포용 index.html 저장하기</button>
+        <button type="button" class="btn-outline" id="modalCopyHtmlBtn">전체 HTML 코드 복사하기</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Host Editor Modal -->
+  <div class="modal-backdrop" id="hostEditorModal">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h3 class="modal-title">호스트 설정 · 정보 추가/수정</h3>
+        <button type="button" class="modal-close" data-close="hostEditorModal">×</button>
+      </div>
+
+      <p class="subtle-note" style="text-align:left;margin-bottom:12px;">
+        입력 후 <strong>[배포용 index.html 저장]</strong>을 누르면 수정된 내용이 영구 반영된 새 파일이 만들어집니다.
+      </p>
+
+      <div class="editor-section-title" style="border-top:none;margin-top:0;padding-top:0;">기본 예식 정보</div>
+      <div class="editor-row-2">
+        <div class="form-group">
+          <label class="form-label" for="edGroomName">신랑 성함</label>
+          <input class="form-input" id="edGroomName" type="text" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edBrideName">신부 성함</label>
+          <input class="form-input" id="edBrideName" type="text" />
+        </div>
+      </div>
+      <div class="editor-row-2">
+        <div class="form-group">
+          <label class="form-label" for="edGroomEng">신랑 영문</label>
+          <input class="form-input" id="edGroomEng" type="text" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edBrideEng">신부 영문</label>
+          <input class="form-input" id="edBrideEng" type="text" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edDateLocal">예식 일시</label>
+        <input class="form-input" id="edDateLocal" type="datetime-local" />
+      </div>
+
+      <div class="editor-section-title">예식장 정보</div>
+      <div class="form-group">
+        <label class="form-label" for="edVenueName">예식장 이름</label>
+        <input class="form-input" id="edVenueName" type="text" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edVenueHall">상세 홀 · 층수 (선택)</label>
+        <input class="form-input" id="edVenueHall" type="text" placeholder="예: 2층 그랜드홀" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edVenueAddress">도로명 주소</label>
+        <input class="form-input" id="edVenueAddress" type="text" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edVenueTel">대표전화</label>
+        <input class="form-input" id="edVenueTel" type="text" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edDirectionsNote">대중교통 / 셔틀 안내 (선택)</label>
+        <textarea class="form-textarea" id="edDirectionsNote" placeholder="지하철역, 버스 노선, 셔틀 정보 등"></textarea>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edParkingNote">주차 안내 (선택)</label>
+        <textarea class="form-textarea" id="edParkingNote" placeholder="무료 주차 시간, 주차장 위치 등"></textarea>
+      </div>
+
+      <div class="editor-section-title">인사말 및 혼주 성함</div>
+      <div class="form-group">
+        <label class="form-label" for="edGreetingTitle">인사말 소제목</label>
+        <input class="form-input" id="edGreetingTitle" type="text" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="edGreetingBody">인사말 본문</label>
+        <textarea class="form-textarea" id="edGreetingBody" style="min-height:110px;"></textarea>
+      </div>
+      <div class="editor-row-2">
+        <div class="form-group">
+          <label class="form-label" for="edGroomFather">신랑 부 성함</label>
+          <input class="form-input" id="edGroomFather" type="text" placeholder="미입력 시 숨김" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edGroomMother">신랑 모 성함</label>
+          <input class="form-input" id="edGroomMother" type="text" placeholder="미입력 시 숨김" />
+        </div>
+      </div>
+      <div class="editor-row-2">
+        <div class="form-group">
+          <label class="form-label" for="edBrideFather">신부 부 성함</label>
+          <input class="form-input" id="edBrideFather" type="text" placeholder="미입력 시 숨김" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edBrideMother">신부 모 성함</label>
+          <input class="form-input" id="edBrideMother" type="text" placeholder="미입력 시 숨김" />
+        </div>
+      </div>
+      <div class="editor-row-2">
+        <div class="form-group">
+          <label class="form-label" for="edGroomRel">신랑 호칭</label>
+          <input class="form-input" id="edGroomRel" type="text" placeholder="예: 장남, 아들" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="edBrideRel">신부 호칭</label>
+          <input class="form-input" id="edBrideRel" type="text" placeholder="예: 장녀, 딸" />
+        </div>
+      </div>
+
+      <div class="editor-section-title">계좌번호 설정</div>
+      <p class="subtle-note" style="text-align:left;margin-bottom:8px;">은행 · 계좌번호 · 예금주 순으로 입력하세요.</p>
+      <div id="edGroomAccList"></div>
+      <button type="button" class="btn-outline" id="addGroomAccBtn" style="width:100%;margin-bottom:12px;">+ 신랑 측 계좌 추가</button>
+      <div id="edBrideAccList"></div>
+      <button type="button" class="btn-outline" id="addBrideAccBtn" style="width:100%;margin-bottom:8px;">+ 신부 측 계좌 추가</button>
+
+      <div class="editor-section-title">실제 사진 추가 (갤러리)</div>
+      <p class="subtle-note" style="text-align:left;margin-bottom:8px;">최대 6장까지 기기 사진을 넣어 미리보기 및 파일에 포함할 수 있습니다. (자동 리사이즈)</p>
+      <input class="form-input" id="edPhotoInput" type="file" accept="image/*" multiple style="margin-bottom:8px;" />
+      <div id="edPhotoPreview" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px;"></div>
+      <button type="button" class="btn-outline" id="clearPhotosBtn" style="width:100%;margin-bottom:6px;">기본 별빛 일러스트로 복원</button>
+
+      <div class="editor-section-title">외부 RSVP 구글 폼 연결 (선택)</div>
+      <div class="form-group">
+        <label class="form-label" for="edRsvpUrl">구글 폼 / 외부 응답 주소 (https://...)</label>
+        <input class="form-input" id="edRsvpUrl" type="url" placeholder="https://forms.gle/..." />
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:9px;margin-top:18px;">
+        <button type="button" class="btn-gold" id="applyEditorBtn">미리보기에 즉시 적용</button>
+        <button type="button" class="btn-outline" id="exportEditorBtn">배포용 index.html 저장하기</button>
+        <button type="button" class="btn-outline" id="copyEditorCodeBtn">수정된 전체 HTML 코드 복사</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Embedded Permanent Config -->
+  <script id="invitation-config" type="application/json">
+{
+  "exported": false,
+  "groomName": "김재윤",
+  "brideName": "백지연",
+  "groomEng": "Jaeyoon",
+  "brideEng": "Jiyeon",
+  "monogram": "J & J",
+  "weddingDateISO": "2027-02-13T12:00:00+09:00",
+  "dateDisplay": "2027년 2월 13일 토요일 낮 12:00",
+  "venueName": "S가든웨딩 (에스가든대전)",
+  "venueShort": "에스가든대전",
+  "venueHall": "",
+  "venueAddress": "대전광역시 서구 월드컵대로484번안길 10",
+  "venueTel": "042-538-9946",
+  "venueAmenity": "휠체어 출입구 · 주차장 · 화장실 이용 가능",
+  "directionsNote": "",
+  "parkingNote": "",
+  "greetingTitle": "어느 별빛 아래, 두 사람의 이야기",
+  "greetingBody": "서로의 가장 빛나는 별이 되어\n함께 걸어갈 새로운 계절을 시작합니다.\n\n추운 겨울의 끝자락에서 피어나는\n저희 두 사람의 따뜻한 약속의 자리에\n소중한 발걸음으로 축복을 더해주세요.",
+  "groomFather": "",
+  "groomMother": "",
+  "brideFather": "",
+  "brideMother": "",
+  "groomRelation": "장남",
+  "brideRelation": "장녀",
+  "groomAccounts": [],
+  "brideAccounts": [],
+  "rsvpExternalUrl": "",
+  "ogImageUrl": "",
+  "customGallery": []
+}
+  </script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ============================================
+         1. CONFIG & STATE
+      ============================================ */
+      const configEl = document.getElementById('invitation-config');
+      let CONFIG = {};
+      try {
+        CONFIG = JSON.parse(configEl.textContent);
+      } catch (e) {
+        CONFIG = {};
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const forceEdit = params.get('edit') === '1';
+
+      /* Escape helper */
+      function esc(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      /* Local storage safe helpers */
+      const LS_RSVP = 'wedding_rsvp_jaeyoon_jiyeon_v1';
+      const LS_GB = 'wedding_gb_jaeyoon_jiyeon_v1';
+
+      function lsGet(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function lsSet(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+
+      /* Toast helper */
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+      }
+
+      /* Copy helper with textarea fallback */
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast(successMsg || '복사되었습니다.');
+          }).catch(() => fallbackCopy(text, successMsg));
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg || '복사되었습니다.');
+        } catch (e) {
+          showToast('복사에 실패했습니다. 길게 눌러 복사해주세요.');
+        }
+        document.body.removeChild(ta);
+      }
+
+      /* Date formatting helper (KST) */
+      function getWeddingDate() {
+        const d = new Date(CONFIG.weddingDateISO || '2027-02-13T12:00:00+09:00');
+        return isNaN(d.getTime()) ? new Date('2027-02-13T12:00:00+09:00') : d;
+      }
+
+      function formatDateKorean(dateObj) {
+        const days = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
+        const y = dateObj.getFullYear();
+        const m = dateObj.getMonth() + 1;
+        const d = dateObj.getDate();
+        const dow = days[dateObj.getDay()];
+        const h24 = dateObj.getHours();
+        const min = String(dateObj.getMinutes()).padStart(2, '0');
+        let period = '오전';
+        let h12 = h24;
+        if (h24 === 12) {
+          period = '낮';
+          h12 = 12;
+        } else if (h24 > 12) {
+          period = '오후';
+          h12 = h24 - 12;
+        } else if (h24 === 0) {
+          period = '자정';
+          h12 = 12;
+        }
+        const timeStr = `${period} ${h12}:${min}`;
+        return {
+          full: `${y}년 ${m}월 ${d}일 ${dow} ${timeStr}`,
+          short: `${y}. ${String(m).padStart(2, '0')}. ${String(d).padStart(2, '0')}. ${dow.replace('요일', '')} ${timeStr}`,
+          monthTitle: `${y}년 ${m}월`,
+          timePill: `${dow} ${timeStr}`,
+          dotDate: `${y}. ${String(m).padStart(2, '0')}. ${String(d).padStart(2, '0')}`
+        };
+      }
+
+      /* ============================================
+         2. STARRY SKY CANVAS & SHOOTING STARS
+      ============================================ */
+      const starCanvas = document.getElementById('starCanvas');
+      const ctx = starCanvas.getContext('2d');
+      let W = 0, H = 0;
+      let stars = [];
+      let shootingStars = [];
+      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function resizeCanvas() {
+        W = starCanvas.width = window.innerWidth;
+        H = starCanvas.height = window.innerHeight;
+        const count = Math.min(130, Math.floor((W * H) / 7200));
+        stars = Array.from({ length: count }, () => ({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          r: Math.random() * 1.65 + 0.35,
+          a: Math.random() * 0.8 + 0.2,
+          speed: Math.random() * 0.015 + 0.005,
+          phase: Math.random() * Math.PI * 2,
+          gold: Math.random() > 0.72
+        }));
+      }
+
+      function spawnShootingStar() {
+        if (reduceMotion) return;
+        shootingStars.push({
+          x: Math.random() * W * 0.75,
+          y: Math.random() * H * 0.35,
+          len: Math.random() * 90 + 60,
+          speed: Math.random() * 6 + 6,
+          angle: Math.PI / 5 + (Math.random() * 0.14 - 0.07),
+          life: 1
+        });
+      }
+
+      function drawStars(t) {
+        ctx.clearRect(0, 0, W, H);
+        for (let i = 0; i < stars.length; i++) {
+          const s = stars[i];
+          const alpha = reduceMotion ? s.a : (0.28 + 0.72 * (0.5 + 0.5 * Math.sin(t * s.speed * 0.06 + s.phase))) * s.a;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = s.gold
+            ? `rgba(255, 229, 158, ${alpha.toFixed(3)})`
+            : `rgba(235, 244, 255, ${alpha.toFixed(3)})`;
+          ctx.fill();
+        }
+
+        // Shooting stars
+        for (let i = shootingStars.length - 1; i >= 0; i--) {
+          const sh = shootingStars[i];
+          const ex = sh.x - Math.cos(sh.angle) * sh.len;
+          const ey = sh.y - Math.sin(sh.angle) * sh.len;
+          const grad = ctx.createLinearGradient(sh.x, sh.y, ex, ey);
+          grad.addColorStop(0, `rgba(255, 244, 200, ${sh.life.toFixed(3)})`);
+          grad.addColorStop(1, 'rgba(255, 244, 200, 0)');
+          ctx.beginPath();
+          ctx.moveTo(sh.x, sh.y);
+          ctx.lineTo(ex, ey);
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 1.8;
+          ctx.stroke();
+
+          sh.x += Math.cos(sh.angle) * sh.speed;
+          sh.y += Math.sin(sh.angle) * sh.speed;
+          sh.life -= 0.022;
+          if (sh.life <= 0) shootingStars.splice(i, 1);
+        }
+
+        if (!reduceMotion) requestAnimationFrame(drawStars);
+      }
+
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+      requestAnimationFrame(drawStars);
+      setInterval(() => {
+        if (!document.hidden && Math.random() > 0.35) spawnShootingStar();
+      }, 4200);
+
+      /* Subtle tap fairy dust */
+      document.addEventListener('pointerdown', (e) => {
+        if (reduceMotion) return;
+        for (let i = 0; i < 4; i++) {
+          const sp = document.createElement('span');
+          sp.className = 'tap-sparkle';
+          sp.style.left = e.clientX + 'px';
+          sp.style.top = e.clientY + 'px';
+          const angle = (Math.PI * 2 * i) / 4 + Math.random() * 0.8;
+          const dist = 16 + Math.random() * 20;
+          sp.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
+          sp.style.setProperty('--dy', Math.sin(angle) * dist + 'px');
+          document.body.appendChild(sp);
+          setTimeout(() => sp.remove(), 750);
+        }
+      });
+
+      /* ============================================
+         3. WEB AUDIO MUSIC-BOX BGM (No external MP3)
+      ============================================ */
+      let audioCtx = null;
+      let bgmTimer = null;
+      let bgmPlaying = false;
+      let noteStep = 0;
+
+      // Dreamy original music-box waltz in F major (frequencies in Hz)
+      const melody = [
+        [349.23, 261.63], [440.00, 0], [523.25, 0],
+        [587.33, 293.66], [523.25, 0], [440.00, 0],
+        [466.16, 233.08], [523.25, 0], [587.33, 0],
+        [523.25, 261.63], [440.00, 0], [0, 0],
+        [392.00, 261.63], [440.00, 0], [466.16, 0],
+        [523.25, 349.23], [659.25, 0], [698.46, 0],
+        [587.33, 233.08], [523.25, 0], [440.00, 0],
+        [392.00, 261.63], [0, 0], [349.23, 261.63]
+      ];
+
+      function playChime(freq, duration, gainPeak) {
+        if (!audioCtx || freq <= 0) return;
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const osc2 = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+        osc2.type = 'triangle';
+        osc2.frequency.setValueAtTime(freq * 2, now);
+
+        const g2 = audioCtx.createGain();
+        g2.gain.setValueAtTime(0.08, now);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(gainPeak, now + 0.025);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+        osc.connect(gain);
+        osc2.connect(g2);
+        g2.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start(now);
+        osc2.start(now);
+        osc.stop(now + duration + 0.05);
+        osc2.stop(now + duration + 0.05);
+      }
+
+      function startBGM() {
+        try {
+          if (!audioCtx) {
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          }
+          if (audioCtx.state === 'suspended') {
+            audioCtx.resume();
+          }
+          if (bgmPlaying) return;
+          bgmPlaying = true;
+          updateBGMUI();
+          bgmTimer = setInterval(() => {
+            const pair = melody[noteStep % melody.length];
+            if (pair[0]) playChime(pair[0], 1.65, 0.07);
+            if (pair[1]) playChime(pair[1], 2.2, 0.032);
+            noteStep++;
+          }, 520);
+        } catch (e) {}
+      }
+
+      function stopBGM() {
+        bgmPlaying = false;
+        clearInterval(bgmTimer);
+        bgmTimer = null;
+        updateBGMUI();
+      }
+
+      function updateBGMUI() {
+        const btn = document.getElementById('bgmBtn');
+        const label = document.getElementById('bgmLabel');
+        btn.classList.toggle('bgm-playing', bgmPlaying);
+        label.textContent = bgmPlaying ? 'BGM ON' : 'BGM OFF';
+      }
+
+      document.getElementById('bgmBtn').addEventListener('click', () => {
+        if (bgmPlaying) stopBGM();
+        else startBGM();
+      });
+
+      /* ============================================
+         4. ENVELOPE OPENING CONTROLLER
+      ============================================ */
+      const envelopeOverlay = document.getElementById('envelopeOverlay');
+      const envelopeStage = document.getElementById('envelopeStage');
+      const magicArcOverlay = document.getElementById('magicArcOverlay');
+      const heroSection = document.getElementById('heroSection');
+      let isOpening = false;
+
+      function openEnvelope(playSound) {
+        if (isOpening) return;
+        isOpening = true;
+        envelopeStage.classList.add('opening');
+        if (playSound) startBGM();
+
+        setTimeout(() => {
+          magicArcOverlay.classList.add('active');
+          spawnShootingStar();
+        }, 450);
+
+        setTimeout(() => {
+          envelopeOverlay.classList.add('opened-done');
+          document.body.classList.remove('envelope-locked');
+          heroSection.classList.add('hero-ready');
+          magicArcOverlay.classList.remove('active');
+          window.scrollTo({ top: 0 });
+        }, 1700);
+      }
+
+      document.getElementById('waxSealBtn').addEventListener('click', (e) => {
+        e.stopPropagation();
+        openEnvelope(true);
+      });
+      envelopeStage.addEventListener('click', () => openEnvelope(true));
+      document.getElementById('skipIntroBtn').addEventListener('click', () => {
+        envelopeOverlay.classList.add('opened-done');
+        document.body.classList.remove('envelope-locked');
+        heroSection.classList.add('hero-ready');
+        isOpening = true;
+      });
+      document.getElementById('replayBtn').addEventListener('click', () => {
+        isOpening = false;
+        envelopeStage.classList.remove('opening');
+        envelopeOverlay.classList.remove('opened-done');
+        heroSection.classList.remove('hero-ready');
+        document.body.classList.add('envelope-locked');
+        window.scrollTo({ top: 0 });
+      });
+
+      /* ============================================
+         5. DEFAULT 6 STORYBOOK SVG SCENES
+      ============================================ */
+      const DEFAULT_GALLERY = [
+        {
+          caption: '01 · 별빛 성 아래의 약속',
+          svg: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b173a"/><stop offset="65%" stop-color="#1b3068"/><stop offset="100%" stop-color="#2c3e75"/></linearGradient></defs><rect width="400" height="300" fill="url(#g1)"/><circle cx="290" cy="76" r="32" fill="#fff1c4" opacity="0.9"/><circle cx="290" cy="76" r="64" fill="#f2d28b" opacity="0.14"/><path d="M55 155 Q200 20 345 145" fill="none" stroke="#f7dc96" stroke-width="2" opacity="0.85"/><g fill="#0c1532"><polygon points="150,240 165,135 180,240"/><polygon points="178,240 200,98 222,240"/><polygon points="220,240 235,140 250,240"/><rect x="132" y="190" width="136" height="60"/><path d="M0 245 Q200 225 400 245 V300 H0 Z"/></g><g fill="#ffe296"><circle cx="200" cy="148" r="4"/><rect x="195" y="182" width="10" height="16" rx="5"/><circle cx="100" cy="60" r="2"/><circle cx="145" cy="40" r="1.5"/><circle cx="242" cy="48" r="2"/></g></svg>`
+        },
+        {
+          caption: '02 · 초승달 호숫가의 산책',
+          svg: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#071129"/><stop offset="55%" stop-color="#193366"/><stop offset="100%" stop-color="#0d1b3f"/></linearGradient></defs><rect width="400" height="300" fill="url(#g2)"/><path d="M198 46 A38 38 0 1 0 228 104 A31 31 0 1 1 198 46 Z" fill="#fff0be"/><path d="M0 190 Q200 170 400 190 V300 H0 Z" fill="#091532"/><g fill="#f2d28b" opacity="0.35"><rect x="148" y="205" width="104" height="3" rx="1.5"/><rect x="166" y="220" width="68" height="2.5" rx="1.2"/><rect x="180" y="236" width="40" height="2" rx="1"/></g><g fill="#081024"><circle cx="191" cy="164" r="7"/><path d="M182 192 L187 172 H195 L200 192 Z"/><circle cx="211" cy="167" r="6.5"/><path d="M202 192 L207 175 H215 L220 192 Z"/></g><g fill="#fff5cc"><circle cx="80" cy="70" r="1.8"/><circle cx="320" cy="60" r="2.2"/><circle cx="122" cy="112" r="1.4"/><circle cx="290" cy="118" r="1.6"/></g></svg>`
+        },
+        {
+          caption: '03 · 황금 등불이 피어나는 밤',
+          svg: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0b122b"/><stop offset="60%" stop-color="#28234a"/><stop offset="100%" stop-color="#402d42"/></linearGradient></defs><rect width="400" height="300" fill="url(#g3)"/><g fill="#f7c86d"><rect x="92" y="102" width="18" height="24" rx="5" opacity="0.9"/><rect x="150" y="64" width="22" height="28" rx="6" opacity="0.95"/><rect x="234" y="88" width="20" height="26" rx="5" opacity="0.92"/><rect x="294" y="128" width="16" height="22" rx="4" opacity="0.82"/><rect x="192" y="142" width="24" height="30" rx="6" opacity="0.96"/><rect x="118" y="182" width="14" height="19" rx="4" opacity="0.72"/><rect x="268" y="176" width="15" height="20" rx="4" opacity="0.76"/></g><g fill="#fff6d6" opacity="0.45"><circle cx="101" cy="114" r="26"/><circle cx="161" cy="78" r="32"/><circle cx="244" cy="101" r="28"/><circle cx="204" cy="157" r="34"/></g><path d="M0 245 Q200 228 400 248 V300 H0 Z" fill="#0d1326"/></svg>`
+        },
+        {
+          caption: '04 · 은하수 정원의 두 별',
+          svg: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#060c22"/><stop offset="50%" stop-color="#172c61"/><stop offset="100%" stop-color="#0b1535"/></linearGradient></defs><rect width="400" height="300" fill="url(#g4)"/><path d="M-20 210 Q180 110 420 50" fill="none" stroke="rgba(255,244,205,0.22)" stroke-width="58"/><g fill="#fff4cc"><path d="M166 130 L170 140 L180 144 L170 148 L166 158 L162 148 L152 144 L162 140 Z"/><path d="M236 100 L239 108 L247 111 L239 114 L236 122 L233 114 L225 111 L233 108 Z"/></g><path d="M178 140 Q204 128 228 114" fill="none" stroke="#f2d28b" stroke-width="1.2" stroke-dasharray="4 4"/><g fill="#ffffff" opacity="0.7"><circle cx="70" cy="190" r="1.5"/><circle cx="120" cy="160" r="2"/><circle cx="290" cy="88" r="1.8"/><circle cx="340" cy="70" r="1.4"/><circle cx="195" cy="175" r="1.2"/><circle cx="265" cy="148" r="1.5"/></g><path d="M0 248 Q120 225 200 242 Q300 222 400 248 V300 H0 Z" fill="#070e23"/></svg>`
+        },
+        {
+          caption: '05 · 별가루가 흩날리는 겨울밤',
+          svg: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0a1638"/><stop offset="100%" stop-color="#213a73"/></linearGradient></defs><rect width="400" height="300" fill="url(#g5)"/><g fill="#e8efff" opacity="0.82"><polygon points="48,255 68,185 88,255" fill="#101f44"/><polygon points="80,255 104,165 128,255" fill="#0b1533"/><polygon points="274,255 302,160 330,255" fill="#0b1533"/><polygon points="318,255 340,185 362,255" fill="#101f44"/></g><path d="M0 250 Q200 232 400 250 V300 H0 Z" fill="#dde7fa" opacity="0.85"/><g fill="#fff6d6"><circle cx="140" cy="72" r="2.2"/><circle cx="204" cy="52" r="3"/><circle cx="255" cy="96" r="2"/><circle cx="170" cy="128" r="1.8"/><circle cx="232" cy="146" r="2.4"/><circle cx="96" cy="112" r="1.6"/><circle cx="312" cy="110" r="1.9"/></g><path d="M180 205 A20 20 0 0 1 220 205" fill="none" stroke="#f2d28b" stroke-width="2" opacity="0.9"/><circle cx="200" cy="196" r="6" fill="#fff2c4"/></svg>`
+        },
+        {
+          caption: '06 · 새벽빛과 영원의 시작',
+          svg: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0d193d"/><stop offset="55%" stop-color="#334375"/><stop offset="85%" stop-color="#8b6f6a"/><stop offset="100%" stop-color="#f2cf94"/></linearGradient></defs><rect width="400" height="300" fill="url(#g6)"/><circle cx="200" cy="242" r="56" fill="#ffeec2" opacity="0.88"/><path d="M0 245 Q130 228 200 240 Q280 226 400 246 V300 H0 Z" fill="#131f42"/><g fill="none" stroke="#fff3cd" stroke-width="1.4" opacity="0.7"><circle cx="192" cy="116" r="20"/><circle cx="212" cy="116" r="20"/></g><g fill="#fff5cc"><circle cx="88" cy="56" r="1.8"/><circle cx="312" cy="64" r="1.6"/><circle cx="200" cy="48" r="2.2"/></g></svg>`
+        }
+      ];
+
+      function getGalleryItems() {
+        if (Array.isArray(CONFIG.customGallery) && CONFIG.customGallery.length > 0) {
+          return CONFIG.customGallery;
+        }
+        return DEFAULT_GALLERY;
+      }
+
+      /* ============================================
+         6. RENDER ALL SECTIONS FROM CONFIG
+      ============================================ */
+      let currentSlide = 0;
+
+      function renderAll() {
+        const wDate = getWeddingDate();
+        const fmt = formatDateKorean(wDate);
+
+        // Title & OG
+        document.title = `${CONFIG.groomName} ♥ ${CONFIG.brideName} 결혼합니다`;
+
+        // Envelope
+        document.getElementById('envSubtitle').textContent = `${CONFIG.groomName} ♥ ${CONFIG.brideName}의 초대장`;
+        document.getElementById('envLetterNames').textContent = `${CONFIG.groomName} · ${CONFIG.brideName}`;
+        document.getElementById('envLetterDate').textContent = fmt.short;
+        document.getElementById('waxMonogram').textContent = CONFIG.monogram || 'J&J';
+
+        // Hero
+        document.getElementById('heroGroomName').textContent = CONFIG.groomName;
+        document.getElementById('heroBrideName').textContent = CONFIG.brideName;
+        document.getElementById('heroEngNames').textContent = `${CONFIG.groomEng || 'Jaeyoon'} & ${CONFIG.brideEng || 'Jiyeon'}`;
+        document.getElementById('heroDateDisplay').textContent = fmt.full;
+        document.getElementById('heroVenueDisplay').textContent = CONFIG.venueHall
+          ? `${CONFIG.venueName} ${CONFIG.venueHall}`
+          : CONFIG.venueName;
+
+        // Greeting
+        document.getElementById('greetingTitle').textContent = CONFIG.greetingTitle || '';
+        document.getElementById('greetingBody').textContent = CONFIG.greetingBody || '';
+
+        // Parents
+        const pBox = document.getElementById('parentsBox');
+        const hasGroomP = CONFIG.groomFather || CONFIG.groomMother;
+        const hasBrideP = CONFIG.brideFather || CONFIG.brideMother;
+        let pHtml = '';
+        if (hasGroomP || hasBrideP) {
+          const gp = [CONFIG.groomFather, CONFIG.groomMother].filter(Boolean).join(' · ');
+          const bp = [CONFIG.brideFather, CONFIG.brideMother].filter(Boolean).join(' · ');
+          pHtml += `<p class="parent-row">${esc(gp || '신랑 측')}<span class="role-label">의 ${esc(CONFIG.groomRelation || '장남')}</span><span class="child-name">${esc(CONFIG.groomName)}</span></p>`;
+          pHtml += `<p class="parent-row">${esc(bp || '신부 측')}<span class="role-label">의 ${esc(CONFIG.brideRelation || '장녀')}</span><span class="child-name">${esc(CONFIG.brideName)}</span></p>`;
+        } else {
+          pHtml += `<p class="parent-row">신랑 <span class="child-name">${esc(CONFIG.groomName)}</span> &nbsp;·&nbsp; 신부 <span class="child-name">${esc(CONFIG.brideName)}</span></p>`;
+          pHtml += `<p class="subtle-note">혼주 성함은 호스트 설정에서 입력하시면 이곳에 함께 표기됩니다.</p>`;
+        }
+        pBox.innerHTML = pHtml;
+
+        // Calendar
+        renderCalendar(wDate, fmt);
+        updateCountdown();
+
+        // Gallery
+        renderGallery();
+
+        // Location
+        document.getElementById('venueName').textContent = CONFIG.venueName;
+        const hallEl = document.getElementById('venueHall');
+        if (CONFIG.venueHall) {
+          hallEl.textContent = CONFIG.venueHall;
+          hallEl.classList.remove('hidden');
+        } else {
+          hallEl.classList.add('hidden');
+        }
+        document.getElementById('venueAddress').textContent = CONFIG.venueAddress;
+
+        const telBtn = document.getElementById('callVenueBtn');
+        if (CONFIG.venueTel) {
+          telBtn.href = 'tel:' + CONFIG.venueTel.replace(/[^0-9+]/g, '');
+          telBtn.classList.remove('hidden');
+        } else {
+          telBtn.classList.add('hidden');
+        }
+
+        const mapQuery = encodeURIComponent(`${CONFIG.venueAddress} ${CONFIG.venueShort || CONFIG.venueName}`.trim());
+        const mapNameOnly = encodeURIComponent(CONFIG.venueShort || CONFIG.venueName);
+        document.getElementById('naverMapLink').href = `https://map.naver.com/p/search/${mapQuery}`;
+        document.getElementById('kakaoMapLink').href = `https://map.kakao.com/link/search/${mapNameOnly}`;
+        document.getElementById('googleMapLink').href = `https://www.google.com/maps/search/?api=1&query=${mapQuery}`;
+
+        const amenityList = document.getElementById('amenityList');
+        let amHtml = '';
+        if (CONFIG.venueTel) {
+          amHtml += `<div class="amenity-item"><span class="amenity-tag">대표전화</span><span>${esc(CONFIG.venueTel)}</span></div>`;
+        }
+        if (CONFIG.venueAmenity) {
+          amHtml += `<div class="amenity-item"><span class="amenity-tag">편의시설</span><span>${esc(CONFIG.venueAmenity)}</span></div>`;
+        }
+        if (CONFIG.directionsNote) {
+          amHtml += `<div class="amenity-item"><span class="amenity-tag">교통안내</span><span>${esc(CONFIG.directionsNote)}</span></div>`;
+        }
+        if (CONFIG.parkingNote) {
+          amHtml += `<div class="amenity-item"><span class="amenity-tag">주차안내</span><span>${esc(CONFIG.parkingNote)}</span></div>`;
+        }
+        amenityList.innerHTML = amHtml;
+
+        // Accounts
+        renderAccounts('groomAccountsBox', CONFIG.groomAccounts || []);
+        renderAccounts('brideAccountsBox', CONFIG.brideAccounts || []);
+
+        // External RSVP link
+        const extBox = document.getElementById('externalRsvpBox');
+        const extBtn = document.getElementById('externalRsvpBtn');
+        if (CONFIG.rsvpExternalUrl && /^https?:\/\//i.test(CONFIG.rsvpExternalUrl)) {
+          extBtn.href = CONFIG.rsvpExternalUrl;
+          extBox.classList.remove('hidden');
+        } else {
+          extBox.classList.add('hidden');
+        }
+
+        // Footer
+        document.getElementById('footerNames').textContent = `${(CONFIG.groomEng || 'JAEYOON').toUpperCase()} & ${(CONFIG.brideEng || 'JIYEON').toUpperCase()}`;
+        document.getElementById('footerDateVenue').textContent = `${fmt.dotDate} · ${CONFIG.venueName}`;
+
+        // Host button visibility (auto-hide on exported live site unless ?edit=1)
+        const hostWrap = document.getElementById('hostTriggerWrap');
+        if (CONFIG.exported && !forceEdit) {
+          hostWrap.classList.add('hidden');
+        } else {
+          hostWrap.classList.remove('hidden');
+        }
+      }
+
+      function renderCalendar(wDate, fmt) {
+        document.getElementById('calMonthTitle').textContent = fmt.monthTitle;
+        document.getElementById('calTimePill').textContent = fmt.timePill;
+
+        const year = wDate.getFullYear();
+        const month = wDate.getMonth();
+        const targetDay = wDate.getDate();
+        const firstDow = new Date(year, month, 1).getDay(); // 0 = Sun
+        const daysInMonth = new Date(year, month + 1, 0).getDate();
+
+        const dows = ['일', '월', '화', '수', '목', '금', '토'];
+        let html = dows.map((d, i) => `<div class="cal-dow ${i === 0 ? 'sun' : i === 6 ? 'sat' : ''}">${d}</div>`).join('');
+
+        for (let i = 0; i < firstDow; i++) {
+          html += `<div class="cal-day"></div>`;
+        }
+        for (let day = 1; day <= daysInMonth; day++) {
+          const dow = (firstDow + day - 1) % 7;
+          const classes = ['cal-day'];
+          if (dow === 0) classes.push('sun');
+          if (dow === 6) classes.push('sat');
+          if (day === targetDay) classes.push('wedding-day');
+          html += `<div class="${classes.join(' ')}">${day}</div>`;
+        }
+        document.getElementById('calendarGrid').innerHTML = html;
+      }
+
+      function updateCountdown() {
+        const now = new Date();
+        const target = getWeddingDate();
+        const diff = target.getTime() - now.getTime();
+        const badge = document.getElementById('ddayBadge');
+
+        if (diff > 0) {
+          const totalSec = Math.floor(diff / 1000);
+          const days = Math.floor(totalSec / 86400);
+          const hours = Math.floor((totalSec % 86400) / 3600);
+          const mins = Math.floor((totalSec % 3600) / 60);
+          const secs = totalSec % 60;
+          document.getElementById('cdDays').textContent = String(days);
+          document.getElementById('cdHours').textContent = String(hours).padStart(2, '0');
+          document.getElementById('cdMins').textContent = String(mins).padStart(2, '0');
+          document.getElementById('cdSecs').textContent = String(secs).padStart(2, '0');
+          badge.innerHTML = `${esc(CONFIG.groomName)} · ${esc(CONFIG.brideName)}의 예식까지 <strong>D-${days}</strong> 남았습니다`;
+        } else if (Math.abs(diff) < 86400000 && now.toDateString() === target.toDateString()) {
+          document.getElementById('cdDays').textContent = '0';
+          document.getElementById('cdHours').textContent = '00';
+          document.getElementById('cdMins').textContent = '00';
+          document.getElementById('cdSecs').textContent = '00';
+          badge.innerHTML = `오늘, 두 사람의 동화가 시작됩니다 ✦`;
+        } else {
+          const pastDays = Math.floor(Math.abs(diff) / 86400000);
+          document.getElementById('cdDays').textContent = String(pastDays);
+          document.getElementById('cdHours').textContent = '00';
+          document.getElementById('cdMins').textContent = '00';
+          document.getElementById('cdSecs').textContent = '00';
+          badge.innerHTML = `함께 빛난 지 <strong>D+${pastDays}</strong>일째입니다 ✦`;
+        }
+      }
+      setInterval(updateCountdown, 1000);
+
+      function renderAccounts(containerId, list) {
+        const box = document.getElementById(containerId);
+        if (!Array.isArray(list) || list.length === 0) {
+          box.innerHTML = `<p class="subtle-note" style="padding:10px 0;">계좌 정보는 추후 등록 예정입니다.<br/>(호스트 설정에서 추가 가능)</p>`;
+          return;
+        }
+        box.innerHTML = list.map((acc, idx) => {
+          const copyVal = `${acc.bank} ${acc.number}`.trim();
+          return `
+            <div class="account-card">
+              <div class="account-info">
+                <div class="acc-owner">${esc(acc.bank)} · ${esc(acc.holder)}</div>
+                <div class="acc-num">${esc(acc.number)}</div>
+              </div>
+              <button type="button" class="copy-mini-btn" data-copy-acc="${esc(copyVal)}">복사</button>
+            </div>
+          `;
+        }).join('');
+        box.querySelectorAll('[data-copy-acc]').forEach((btn) => {
+          btn.addEventListener('click', () => copyText(btn.getAttribute('data-copy-acc'), '계좌번호가 복사되었습니다.'));
+        });
+      }
+
+      /* ============================================
+         7. GALLERY SLIDER, SWIPE & LIGHTBOX
+      ============================================ */
+      function renderGallery() {
+        const items = getGalleryItems();
+        if (currentSlide >= items.length) currentSlide = 0;
+
+        const track = document.getElementById('galleryTrack');
+        const thumbs = document.getElementById('galleryThumbs');
+
+        track.innerHTML = items.map((item, idx) => {
+          const media = item.src
+            ? `<img src="${esc(item.src)}" alt="${esc(item.caption || '웨딩 사진 ' + (idx + 1))}" loading="lazy" />`
+            : item.svg;
+          return `
+            <div class="gallery-slide" data-idx="${idx}">
+              ${media}
+              <div class="gallery-slide-caption">
+                <span>${esc(item.caption || '')}</span>
+                <span>${idx + 1} / ${items.length}</span>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        thumbs.innerHTML = items.map((item, idx) => {
+          const media = item.src
+            ? `<img src="${esc(item.src)}" alt="${esc(item.caption || '썸네일 ' + (idx + 1))}" loading="lazy" />`
+            : item.svg;
+          return `<div class="gallery-thumb ${idx === currentSlide ? 'active' : ''}" data-idx="${idx}">${media}</div>`;
+        }).join('');
+
+        track.querySelectorAll('.gallery-slide').forEach((sl) => {
+          sl.addEventListener('click', () => openLightbox(Number(sl.dataset.idx)));
+        });
+        thumbs.querySelectorAll('.gallery-thumb').forEach((th) => {
+          th.addEventListener('click', () => goToSlide(Number(th.dataset.idx)));
+        });
+
+        const hint = document.getElementById('galleryHintNote');
+        if (Array.isArray(CONFIG.customGallery) && CONFIG.customGallery.length > 0) {
+          hint.textContent = '사진을 누르면 전체 화면으로 크게 감상하실 수 있습니다.';
+        } else {
+          hint.textContent = '기본 별빛 일러스트입니다. 호스트 설정에서 실제 웨딩 사진으로 교체할 수 있어요.';
+        }
+        goToSlide(currentSlide);
+      }
+
+      function goToSlide(idx) {
+        const items = getGalleryItems();
+        if (items.length === 0) return;
+        currentSlide = (idx + items.length) % items.length;
+        document.getElementById('galleryTrack').style.transform = `translateX(-${currentSlide * 100}%)`;
+        document.querySelectorAll('.gallery-thumb').forEach((el, i) => {
+          el.classList.toggle('active', i === currentSlide);
+        });
+      }
+
+      document.getElementById('galleryPrev').addEventListener('click', () => goToSlide(currentSlide - 1));
+      document.getElementById('galleryNext').addEventListener('click', () => goToSlide(currentSlide + 1));
+
+      // Touch swipe support
+      let touchStartX = 0;
+      const trackEl = document.getElementById('galleryTrack');
+      trackEl.addEventListener('touchstart', (e) => { touchStartX = e.touches[0].clientX; }, { passive: true });
+      trackEl.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 42) goToSlide(currentSlide + (dx < 0 ? 1 : -1));
+      }, { passive: true });
+
+      // Lightbox
+      function openLightbox(idx) {
+        const items = getGalleryItems();
+        if (!items[idx]) return;
+        currentSlide = idx;
+        const item = items[idx];
+        document.getElementById('lightboxFrame').innerHTML = item.src
+          ? `<img src="${esc(item.src)}" alt="${esc(item.caption || '')}" />`
+          : item.svg;
+        document.getElementById('lightboxCaption').textContent = item.caption || `${idx + 1} / ${items.length}`;
+        document.getElementById('lightboxModal').classList.add('open');
+      }
+      document.getElementById('lbCloseBtn').addEventListener('click', () => document.getElementById('lightboxModal').classList.remove('open'));
+      document.getElementById('lbPrevBtn').addEventListener('click', () => { goToSlide(currentSlide - 1); openLightbox(currentSlide); });
+      document.getElementById('lbNextBtn').addEventListener('click', () => { goToSlide(currentSlide + 1); openLightbox(currentSlide); });
+
+      /* ============================================
+         8. ACCORDION, ADDRESS COPY, RSVP, GUESTBOOK
+      ============================================ */
+      document.querySelectorAll('.accordion-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.getElementById(btn.dataset.acc).classList.toggle('open');
+        });
+      });
+
+      document.getElementById('copyAddressBtn').addEventListener('click', () => {
+        copyText(CONFIG.venueAddress, '예식장 도로명 주소가 복사되었습니다.');
+      });
+
+      // Chip selectors
+      let rsvpSide = '신랑 측';
+      let rsvpAttend = '참석';
+      document.querySelectorAll('#sideChips .chip-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#sideChips .chip-btn').forEach(b => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          rsvpSide = btn.dataset.value;
+        });
+      });
+      document.querySelectorAll('#attendChips .chip-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#attendChips .chip-btn').forEach(b => b.classList.remove('selected'));
+          btn.classList.add('selected');
+          rsvpAttend = btn.dataset.value;
+        });
+      });
+
+      function renderRsvpSummary() {
+        const list = lsGet(LS_RSVP, []);
+        const bar = document.getElementById('rsvpSummaryBar');
+        if (list.length === 0) {
+          bar.textContent = '이 기기에 저장된 RSVP: 아직 없음';
+          return;
+        }
+        const yes = list.filter(x => x.attend === '참석').length;
+        const no = list.filter(x => x.attend === '불참').length;
+        bar.textContent = `이 기기에 저장된 응답 ${list.length}건 (참석 ${yes} · 불참 ${no})`;
+      }
+
+      document.getElementById('rsvpForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('rsvpName').value.trim();
+        if (!name) return showToast('성함을 입력해주세요.');
+        const list = lsGet(LS_RSVP, []);
+        list.unshift({
+          name,
+          side: rsvpSide,
+          attend: rsvpAttend,
+          count: document.getElementById('rsvpCount').value,
+          meal: document.getElementById('rsvpMeal').value,
+          note: document.getElementById('rsvpNote').value.trim(),
+          at: new Date().toISOString()
+        });
+        lsSet(LS_RSVP, list);
+        renderRsvpSummary();
+        e.target.reset();
+        showToast('참석 의사가 이 기기에 저장되었습니다.');
+      });
+
+      function renderGuestbook() {
+        const list = lsGet(LS_GB, []);
+        const box = document.getElementById('guestbookList');
+        if (list.length === 0) {
+          box.innerHTML = `<p class="subtle-note" style="padding:12px 0;">첫 번째 별빛 축하 메시지를 남겨주세요 ✦</p>`;
+          return;
+        }
+        box.innerHTML = list.map((item, idx) => {
+          const dt = new Date(item.at);
+          const dateTxt = `${dt.getFullYear()}.${String(dt.getMonth() + 1).padStart(2, '0')}.${String(dt.getDate()).padStart(2, '0')}`;
+          return `
+            <div class="gb-card">
+              <div class="gb-head">
+                <span class="gb-author">✦ ${esc(item.author)}</span>
+                <span>
+                  <span class="gb-date">${dateTxt}</span>
+                  <button type="button" class="gb-del" data-del-gb="${idx}">삭제</button>
+                </span>
+              </div>
+              <p class="gb-msg">${esc(item.message)}</p>
+            </div>
+          `;
+        }).join('');
+        box.querySelectorAll('[data-del-gb]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const arr = lsGet(LS_GB, []);
+            arr.splice(Number(btn.dataset.delGb), 1);
+            lsSet(LS_GB, arr);
+            renderGuestbook();
+          });
+        });
+      }
+
+      document.getElementById('guestbookForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const author = document.getElementById('gbAuthor').value.trim();
+        const message = document.getElementById('gbMessage').value.trim();
+        if (!author || !message) return;
+        const list = lsGet(LS_GB, []);
+        list.unshift({ author, message, at: new Date().toISOString() });
+        lsSet(LS_GB, list);
+        renderGuestbook();
+        e.target.reset();
+        showToast('별빛 방명록이 등록되었습니다 ✦');
+      });
+
+      /* ============================================
+         9. SAFE SHARE & CLEAN EXPORT (index.html)
+      ============================================ */
+      function isLocalOrPreviewUrl() {
+        const proto = window.location.protocol;
+        const host = window.location.hostname;
+        if (proto === 'file:' || proto === 'about:' || proto === 'blob:' || proto === 'data:') return true;
+        if (!host || host === 'localhost' || host === '127.0.0.1') return true;
+        if (/googleusercontent\.com|scf\.usercontent|sandbox|iframe/i.test(host)) return true;
+        return false;
+      }
+
+      function getCleanPublicUrl() {
+        const u = new URL(window.location.href);
+        u.searchParams.delete('edit');
+        return u.toString();
+      }
+
+      function handleShare(preferNative) {
+        if (isLocalOrPreviewUrl()) {
+          document.getElementById('shareGuideModal').classList.add('open');
+          return;
+        }
+        const cleanUrl = getCleanPublicUrl();
+        const shareData = {
+          title: `${CONFIG.groomName} ♥ ${CONFIG.brideName} 결혼합니다`,
+          text: `${formatDateKorean(getWeddingDate()).full} · ${CONFIG.venueName}`,
+          url: cleanUrl
+        };
+        if (preferNative && navigator.share) {
+          navigator.share(shareData).catch(() => copyText(cleanUrl, '청첩장 링크가 복사되었습니다.'));
+        } else {
+          copyText(cleanUrl, '청첩장 링크가 복사되었습니다.');
+        }
+      }
+
+      document.getElementById('shareBtn').addEventListener('click', () => handleShare(true));
+      document.getElementById('copyLinkBtn').addEventListener('click', () => handleShare(false));
+
+      /* Build clean exported HTML string */
+      function buildExportHtml(markExported) {
+        const exportCfg = JSON.parse(JSON.stringify(CONFIG));
+        if (markExported) exportCfg.exported = true;
+
+        const clone = document.documentElement.cloneNode(true);
+        const clonedBody = clone.querySelector('body');
+        clonedBody.classList.add('envelope-locked');
+
+        // Reset overlays & UI state
+        clone.querySelector('#envelopeStage')?.classList.remove('opening');
+        clone.querySelector('#envelopeOverlay')?.classList.remove('opened-done');
+        clone.querySelector('#magicArcOverlay')?.classList.remove('active');
+        clone.querySelector('#heroSection')?.classList.remove('hero-ready');
+        clone.querySelectorAll('.modal-backdrop').forEach(m => m.classList.remove('open'));
+        clone.querySelectorAll('.reveal').forEach(r => r.classList.remove('visible'));
+        clone.querySelector('#toast')?.classList.remove('show');
+        clone.querySelectorAll('.tap-sparkle').forEach(sp => sp.remove());
+
+        // Update embedded JSON config safely
+        const cfgNode = clone.querySelector('#invitation-config');
+        if (cfgNode) {
+          cfgNode.textContent = '\n' + JSON.stringify(exportCfg, null, 2).replace(/<\//g, '<\\/') + '\n  ';
+        }
+
+        // Update static OG tags to match updated couple/date/venue
+        const fmt = formatDateKorean(getWeddingDate());
+        const titleTxt = `${exportCfg.groomName} ♥ ${exportCfg.brideName} 결혼합니다`;
+        const descTxt = `${fmt.full} · ${exportCfg.venueName}`;
+        const titleEl = clone.querySelector('title');
+        if (titleEl) titleEl.textContent = titleTxt;
+        const ogTitle = clone.querySelector('meta[property="og:title"]');
+        if (ogTitle) ogTitle.setAttribute('content', titleTxt);
+        const ogDesc = clone.querySelector('meta[property="og:description"]');
+        if (ogDesc) ogDesc.setAttribute('content', descTxt);
+
+        return '<!DOCTYPE html>\n' + clone.outerHTML;
+      }
+
+      function downloadIndexHtml(markExported) {
+        const htmlStr = buildExportHtml(markExported);
+        try {
+          const blob = new Blob([htmlStr], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'index.html';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(url), 1500);
+          showToast('index.html 파일 다운로드를 시작했습니다.');
+        } catch (e) {
+          copyText(htmlStr, '다운로드가 차단되어 전체 코드를 복사했습니다.');
+        }
+      }
+
+      document.getElementById('modalDownloadHtmlBtn').addEventListener('click', () => downloadIndexHtml(true));
+      document.getElementById('modalCopyHtmlBtn').addEventListener('click', () => copyText(buildExportHtml(true), '전체 HTML 코드가 복사되었습니다.'));
+
+      /* ============================================
+         10. HOST EDITOR
+      ============================================ */
+      let draftGroomAccs = [];
+      let draftBrideAccs = [];
+      let draftGallery = [];
+
+      function renderEditorAccList(containerId, list) {
+        const box = document.getElementById(containerId);
+        box.innerHTML = list.map((acc, i) => `
+          <div class="editor-acc-item" data-idx="${i}">
+            <input class="form-input" placeholder="은행" value="${esc(acc.bank || '')}" data-field="bank" />
+            <input class="form-input" placeholder="계좌번호" value="${esc(acc.number || '')}" data-field="number" />
+            <input class="form-input" placeholder="예금주" value="${esc(acc.holder || '')}" data-field="holder" />
+            <button type="button" class="modal-close" data-rm="${i}" style="width:28px;height:28px;font-size:15px;">×</button>
+          </div>
+        `).join('');
+        box.querySelectorAll('input').forEach((inp) => {
+          inp.addEventListener('input', () => {
+            const rowIdx = Number(inp.closest('.editor-acc-item').dataset.idx);
+            list[rowIdx][inp.dataset.field] = inp.value;
+          });
+        });
+        box.querySelectorAll('[data-rm]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            list.splice(Number(btn.dataset.rm), 1);
+            renderEditorAccList(containerId, list);
+          });
+        });
+      }
+
+      function renderEditorPhotoPreview() {
+        const box = document.getElementById('edPhotoPreview');
+        if (draftGallery.length === 0) {
+          box.innerHTML = `<span class="subtle-note">기본 별빛 일러스트 사용 중</span>`;
+          return;
+        }
+        box.innerHTML = draftGallery.map((p, i) => `
+          <div style="position:relative;width:64px;height:48px;border-radius:8px;overflow:hidden;border:1px solid rgba(242,210,139,0.4);">
+            <img src="${esc(p.src)}" alt="" style="width:100%;height:100%;object-fit:cover;" />
+            <button type="button" data-rm-photo="${i}" style="position:absolute;top:2px;right:2px;width:16px;height:16px;border-radius:50%;border:none;background:rgba(0,0,0,0.7);color:#fff;font-size:10px;cursor:pointer;">×</button>
+          </div>
+        `).join('');
+        box.querySelectorAll('[data-rm-photo]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            draftGallery.splice(Number(btn.dataset.rmPhoto), 1);
+            renderEditorPhotoPreview();
+          });
+        });
+      }
+
+      function openHostEditor() {
+        const w = getWeddingDate();
+        const pad = (n) => String(n).padStart(2, '0');
+        const localIso = `${w.getFullYear()}-${pad(w.getMonth() + 1)}-${pad(w.getDate())}T${pad(w.getHours())}:${pad(w.getMinutes())}`;
+
+        document.getElementById('edGroomName').value = CONFIG.groomName || '';
+        document.getElementById('edBrideName').value = CONFIG.brideName || '';
+        document.getElementById('edGroomEng').value = CONFIG.groomEng || '';
+        document.getElementById('edBrideEng').value = CONFIG.brideEng || '';
+        document.getElementById('edDateLocal').value = localIso;
+        document.getElementById('edVenueName').value = CONFIG.venueName || '';
+        document.getElementById('edVenueHall').value = CONFIG.venueHall || '';
+        document.getElementById('edVenueAddress').value = CONFIG.venueAddress || '';
+        document.getElementById('edVenueTel').value = CONFIG.venueTel || '';
+        document.getElementById('edDirectionsNote').value = CONFIG.directionsNote || '';
+        document.getElementById('edParkingNote').value = CONFIG.parkingNote || '';
+        document.getElementById('edGreetingTitle').value = CONFIG.greetingTitle || '';
+        document.getElementById('edGreetingBody').value = CONFIG.greetingBody || '';
+        document.getElementById('edGroomFather').value = CONFIG.groomFather || '';
+        document.getElementById('edGroomMother').value = CONFIG.groomMother || '';
+        document.getElementById('edBrideFather').value = CONFIG.brideFather || '';
+        document.getElementById('edBrideMother').value = CONFIG.brideMother || '';
+        document.getElementById('edGroomRel').value = CONFIG.groomRelation || '장남';
+        document.getElementById('edBrideRel').value = CONFIG.brideRelation || '장녀';
+        document.getElementById('edRsvpUrl').value = CONFIG.rsvpExternalUrl || '';
+
+        draftGroomAccs = JSON.parse(JSON.stringify(CONFIG.groomAccounts || []));
+        draftBrideAccs = JSON.parse(JSON.stringify(CONFIG.brideAccounts || []));
+        draftGallery = JSON.parse(JSON.stringify(CONFIG.customGallery || []));
+
+        renderEditorAccList('edGroomAccList', draftGroomAccs);
+        renderEditorAccList('edBrideAccList', draftBrideAccs);
+        renderEditorPhotoPreview();
+
+        document.getElementById('hostEditorModal').classList.add('open');
+      }
+
+      function readEditorIntoConfig() {
+        CONFIG.groomName = document.getElementById('edGroomName').value.trim() || '김재윤';
+        CONFIG.brideName = document.getElementById('edBrideName').value.trim() || '백지연';
+        CONFIG.groomEng = document.getElementById('edGroomEng').value.trim() || 'Jaeyoon';
+        CONFIG.brideEng = document.getElementById('edBrideEng').value.trim() || 'Jiyeon';
+        const dVal = document.getElementById('edDateLocal').value;
+        if (dVal) CONFIG.weddingDateISO = dVal + ':00+09:00';
+        CONFIG.venueName = document.getElementById('edVenueName').value.trim();
+        CONFIG.venueHall = document.getElementById('edVenueHall').value.trim();
+        CONFIG.venueAddress = document.getElementById('edVenueAddress').value.trim();
+        CONFIG.venueTel = document.getElementById('edVenueTel').value.trim();
+        CONFIG.directionsNote = document.getElementById('edDirectionsNote').value.trim();
+        CONFIG.parkingNote = document.getElementById('edParkingNote').value.trim();
+        CONFIG.greetingTitle = document.getElementById('edGreetingTitle').value.trim();
+        CONFIG.greetingBody = document.getElementById('edGreetingBody').value;
+        CONFIG.groomFather = document.getElementById('edGroomFather').value.trim();
+        CONFIG.groomMother = document.getElementById('edGroomMother').value.trim();
+        CONFIG.brideFather = document.getElementById('edBrideFather').value.trim();
+        CONFIG.brideMother = document.getElementById('edBrideMother').value.trim();
+        CONFIG.groomRelation = document.getElementById('edGroomRel').value.trim();
+        CONFIG.brideRelation = document.getElementById('edBrideRel').value.trim();
+        CONFIG.rsvpExternalUrl = document.getElementById('edRsvpUrl').value.trim();
+        CONFIG.groomAccounts = draftGroomAccs.filter(a => a.bank && a.number);
+        CONFIG.brideAccounts = draftBrideAccs.filter(a => a.bank && a.number);
+        CONFIG.customGallery = draftGallery;
+        renderAll();
+      }
+
+      document.getElementById('openHostEditorBtn').addEventListener('click', openHostEditor);
+      document.getElementById('addGroomAccBtn').addEventListener('click', () => {
+        draftGroomAccs.push({ bank: '', number: '', holder: '' });
+        renderEditorAccList('edGroomAccList', draftGroomAccs);
+      });
+      document.getElementById('addBrideAccBtn').addEventListener('click', () => {
+        draftBrideAccs.push({ bank: '', number: '', holder: '' });
+        renderEditorAccList('edBrideAccList', draftBrideAccs);
+      });
+
+      document.getElementById('edPhotoInput').addEventListener('change', (e) => {
+        const files = Array.from(e.target.files || []).slice(0, 6 - draftGallery.length);
+        files.forEach((file) => {
+          const reader = new FileReader();
+          reader.onload = (ev) => {
+            const img = new Image();
+            img.onload = () => {
+              const maxW = 960;
+              const scale = Math.min(1, maxW / img.width);
+              const cv = document.createElement('canvas');
+              cv.width = Math.round(img.width * scale);
+              cv.height = Math.round(img.height * scale);
+              cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+              draftGallery.push({ src: cv.toDataURL('image/jpeg', 0.8), caption: '' });
+              renderEditorPhotoPreview();
+            };
+            img.src = ev.target.result;
+          };
+          reader.readAsDataURL(file);
+        });
+        e.target.value = '';
+      });
+      document.getElementById('clearPhotosBtn').addEventListener('click', () => {
+        draftGallery = [];
+        renderEditorPhotoPreview();
+      });
+
+      document.getElementById('applyEditorBtn').addEventListener('click', () => {
+        readEditorIntoConfig();
+        document.getElementById('hostEditorModal').classList.remove('open');
+        showToast('입력한 정보가 미리보기에 반영되었습니다.');
+      });
+      document.getElementById('exportEditorBtn').addEventListener('click', () => {
+        readEditorIntoConfig();
+        downloadIndexHtml(true);
+      });
+      document.getElementById('copyEditorCodeBtn').addEventListener('click', () => {
+        readEditorIntoConfig();
+        copyText(buildExportHtml(true), '수정된 전체 HTML 코드가 복사되었습니다.');
+      });
+
+      /* Close modal buttons & backdrop tap */
+      document.querySelectorAll('[data-close]').forEach((btn) => {
+        btn.addEventListener('click', () => document.getElementById(btn.dataset.close).classList.remove('open'));
+      });
+      document.querySelectorAll('.modal-backdrop').forEach((bd) => {
+        bd.addEventListener('click', (e) => {
+          if (e.target === bd) bd.classList.remove('open');
+        });
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          document.querySelectorAll('.modal-backdrop.open').forEach(m => m.classList.remove('open'));
+        }
+      });
+
+      /* Scroll Reveal Observer */
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) en.target.classList.add('visible');
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+      /* Initial Render */
+      renderAll();
+      renderRsvpSummary();
+      renderGuestbook();
+    })();
+  </script>
+</body>
+</html>
